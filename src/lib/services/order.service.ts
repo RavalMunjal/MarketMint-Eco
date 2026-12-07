@@ -517,10 +517,12 @@ export async function getOrderByIdForActor(
     return null;
   }
 
-  const ownerId =
-    typeof doc.user === "object" && doc.user !== null && "_id" in doc.user
-      ? doc.user._id.toString()
-      : doc.user.toString();
+  const populatedUser = doc.user as unknown as {
+    _id?: { toString(): string };
+  };
+  const ownerId = populatedUser?._id
+    ? populatedUser._id.toString()
+    : String(doc.user);
 
   if (actorUser.role !== "ADMIN" && ownerId !== actorUser.id) {
     return null;

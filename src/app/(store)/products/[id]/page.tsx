@@ -21,6 +21,9 @@ export const metadata: Metadata = {
 
 export async function generateStaticParams() {
   const ids = await getActiveProductIdsForStaticParams();
+  if (ids.length === 0) {
+    return [{ id: "__placeholder__" }];
+  }
   return ids.map((id) => ({ id }));
 }
 
@@ -31,7 +34,7 @@ interface ProductDetailPageProps {
 async function ProductDetailsContent({ params }: ProductDetailPageProps) {
   const { id } = await params;
 
-  if (!isValidObjectId(id)) {
+  if (id === "__placeholder__" || !isValidObjectId(id)) {
     notFound();
   }
 

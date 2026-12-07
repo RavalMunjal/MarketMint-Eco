@@ -23,13 +23,8 @@ export function WishlistClient({
   useEffect(() => {
     if (!hasHydrated) return;
 
-    const idsToLoad =
-      storeIds.length > 0
-        ? storeIds
-        : initialProducts.map((p) => p.id);
-
+    const idsToLoad = storeIds;
     if (idsToLoad.length === 0) {
-      setProducts([]);
       return;
     }
 
@@ -57,14 +52,18 @@ export function WishlistClient({
     return () => {
       cancelled = true;
     };
-  }, [hasHydrated, storeIds, initialProducts]);
+  }, [hasHydrated, storeIds]);
+
+  const visibleProducts = hasHydrated
+    ? products.filter((p) => storeIds.includes(p.id))
+    : products;
 
   async function handleRemove(productId: string) {
     setProducts((prev) => prev.filter((p) => p.id !== productId));
     await toggleWishlistWithSync(productId, true);
   }
 
-  if (loading && products.length === 0) {
+  if (loading && visibleProducts.length === 0) {
     return (
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {Array.from({ length: 4 }).map((_, i) => (
@@ -77,7 +76,7 @@ export function WishlistClient({
     );
   }
 
-  if (products.length === 0) {
+  if (visibleProducts.length === 0) {
     return (
       <div className="rounded-2xl border border-[#E2E5DF] bg-white p-12 text-center">
         <Heart className="mx-auto h-11 w-11 text-[#183C32]/50" />
@@ -99,7 +98,7 @@ export function WishlistClient({
 
   return (
     <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-      {products.map((product) => (
+      {visibleProducts.map((product) => (
         <div
           key={product.id}
           className="flex flex-col overflow-hidden rounded-xl border border-[#E2E5DF] bg-white"

@@ -25,14 +25,15 @@ const revenueEntrySchema = new Schema<IRevenueEntry>(
       type: Number,
       required: true,
       validate: {
-        validator: function (this: IRevenueEntry, value: number) {
-          if (this.type === "SALE") {
+        validator: function (value: number) {
+          const doc = this as { type?: RevenueType };
+          if (doc.type === "SALE") {
             return value > 0;
           }
-          if (this.type === "REFUND") {
+          if (doc.type === "REFUND") {
             return value < 0;
           }
-          return false;
+          return true;
         },
         message: "SALE amount must be positive and REFUND amount must be negative",
       },

@@ -130,7 +130,7 @@ export async function logoutAction() {
 }
 
 export async function updateProfileAction(
-  _prevState: ActionResult,
+  _prevState: ActionResult<{ name: string }>,
   formData: FormData
 ): Promise<ActionResult<{ name: string }>> {
   try {
