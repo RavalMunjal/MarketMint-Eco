@@ -3,7 +3,6 @@
 import bcrypt from "bcrypt";
 import { AuthError } from "next-auth";
 import { revalidatePath } from "next/cache";
-import { redirect } from "next/navigation";
 import { signIn, signOut } from "@/auth";
 import { getApiUser } from "@/lib/auth-helpers";
 import { connectToDatabase } from "@/lib/mongodb";
@@ -74,9 +73,9 @@ export async function registerUserAction(
 }
 
 export async function loginWithCredentialsAction(
-  _prevState: ActionResult,
+  _prevState: ActionResult<{ redirectTo?: string }>,
   formData: FormData
-): Promise<ActionResult> {
+): Promise<ActionResult<{ redirectTo?: string }>> {
   const raw = {
     email: String(formData.get("email") || ""),
     password: String(formData.get("password") || ""),
@@ -95,15 +94,18 @@ export async function loginWithCredentialsAction(
     };
   }
 
-  let shouldRedirect = false;
-
   try {
     await signIn("credentials", {
       email: parsed.data.email,
       password: parsed.data.password,
       redirect: false,
     });
-    shouldRedirect = true;
+
+    return {
+      success: true,
+      message: "Signed in successfully.",
+      data: { redirectTo: callbackUrl },
+    };
   } catch (error) {
     if (error instanceof AuthError) {
       return {
@@ -116,12 +118,6 @@ export async function loginWithCredentialsAction(
       message: "Unable to sign in right now. Please try again.",
     };
   }
-
-  if (shouldRedirect) {
-    redirect(callbackUrl);
-  }
-
-  return { success: true, message: "Signed in successfully." };
 }
 
 export async function loginWithGoogleAction(callbackUrl: string = "/") {
