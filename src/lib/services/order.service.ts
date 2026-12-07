@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import { connectToDatabase } from "@/lib/mongodb";
+import { connectToDatabase, runInTransaction } from "@/lib/mongodb";
 import Cart from "@/models/Cart";
 import Order from "@/models/Order";
 import Product from "@/models/Product";
@@ -117,13 +117,9 @@ export async function createOrderFromUserCart(
   actorUser: AuthenticatedUser,
   shippingAddress: ShippingAddressDTO
 ): Promise<OrderDTO> {
-  await connectToDatabase();
-  const session = await mongoose.startSession();
+  let createdOrderDoc: OrderDTO | null = null;
 
-  try {
-    let createdOrderDoc: OrderDTO | null = null;
-
-    await session.withTransaction(async () => {
+  await runInTransaction(async (session) => {
       const cart = await Cart.findOne({ user: actorUser.id }).session(session);
       if (!cart || cart.items.length === 0) {
         throw new ServiceError("Your cart is empty.", 400);
@@ -206,7 +202,7 @@ export async function createOrderFromUserCart(
             stock: { $gte: totalQty },
           },
           { $inc: { stock: -totalQty } },
-          { session, new: true }
+          { session: session ?? undefined, new: true }
         );
 
         if (!updatedProduct) {
@@ -236,7 +232,7 @@ export async function createOrderFromUserCart(
               },
             },
             { $inc: { "variants.$.stock": -item.quantity } },
-            { session, new: true }
+            { session: session ?? undefined, new: true }
           );
           if (!variantUpdate) {
             throw new ServiceError(
@@ -275,26 +271,23 @@ export async function createOrderFromUserCart(
             deliveredAt: null,
           },
         ],
-        { session }
+        session ? { session } : undefined
       );
 
       await Cart.updateOne(
         { user: actorUser.id },
         { $set: { items: [] } },
-        { session }
+        session ? { session } : undefined
       );
 
       createdOrderDoc = serializeOrder(createdOrders[0].toObject());
-    });
+  });
 
-    if (!createdOrderDoc) {
-      throw new ServiceError("Could not create order.", 500);
-    }
-
-    return createdOrderDoc;
-  } finally {
-    await session.endSession();
+  if (!createdOrderDoc) {
+    throw new ServiceError("Could not create order.", 500);
   }
+
+  return createdOrderDoc;
 }
 
 export async function transitionOrderStatus(params: {
@@ -309,13 +302,9 @@ export async function transitionOrderStatus(params: {
     throw new ServiceError("Invalid order ID.", 400);
   }
 
-  await connectToDatabase();
-  const session = await mongoose.startSession();
+  let updatedOrderDto: OrderDTO | null = null;
 
-  try {
-    let updatedOrderDto: OrderDTO | null = null;
-
-    await session.withTransaction(async () => {
+  await runInTransaction(async (session) => {
       const order = await Order.findById(orderId).session(session);
       if (!order) {
         throw new ServiceError("Order not found.", 404);
@@ -375,7 +364,7 @@ export async function transitionOrderStatus(params: {
             },
           },
         },
-        { session, new: true }
+        { session: session ?? undefined, new: true }
       ).populate("user", "name email");
 
       if (!updatedOrder) {
@@ -395,7 +384,7 @@ export async function transitionOrderStatus(params: {
           await Product.updateOne(
             { _id: item.product },
             { $inc: { stock: item.quantity } },
-            { session }
+            session ? { session } : undefined
           );
 
           if (item.variant) {
@@ -410,7 +399,7 @@ export async function transitionOrderStatus(params: {
                 },
               },
               { $inc: { "variants.$.stock": item.quantity } },
-              { session }
+              session ? { session } : undefined
             );
           }
         }
@@ -433,7 +422,7 @@ export async function transitionOrderStatus(params: {
                 createdAt: now,
               },
             ],
-            { session }
+            session ? { session } : undefined
           );
         }
       }
@@ -454,22 +443,19 @@ export async function transitionOrderStatus(params: {
                 createdAt: now,
               },
             ],
-            { session }
+            session ? { session } : undefined
           );
         }
       }
 
       updatedOrderDto = serializeOrder(updatedOrder.toObject());
-    });
+  });
 
-    if (!updatedOrderDto) {
-      throw new ServiceError("Could not update order status.", 500);
-    }
-
-    return updatedOrderDto;
-  } finally {
-    await session.endSession();
+  if (!updatedOrderDto) {
+    throw new ServiceError("Could not update order status.", 500);
   }
+
+  return updatedOrderDto;
 }
 
 export async function getUserOrders(

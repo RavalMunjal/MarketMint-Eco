@@ -145,26 +145,20 @@ export function RegisterForm({
         </Button>
       </form>
 
-      <div className="my-5 flex items-center gap-3">
-        <div className="h-px flex-1 bg-[#E2E5DF]" />
-        <span className="text-xs font-medium uppercase text-[#6b7570]">or</span>
-        <div className="h-px flex-1 bg-[#E2E5DF]" />
-      </div>
+      {isGoogleEnabled && (
+        <>
+          <div className="my-5 flex items-center gap-3">
+            <div className="h-px flex-1 bg-[#E2E5DF]" />
+            <span className="text-xs font-medium uppercase text-[#6b7570]">or</span>
+            <div className="h-px flex-1 bg-[#E2E5DF]" />
+          </div>
 
-      {isGoogleEnabled ? (
-        <form action={loginWithGoogleAction.bind(null, callbackUrl)}>
-          <Button type="submit" variant="outline" size="lg" className="w-full">
-            Continue with Google
-          </Button>
-        </form>
-      ) : (
-        <div className="rounded-lg border border-[#E2E5DF] bg-[#F6F4EE] p-3 text-xs text-[#525e58]">
-          Google OAuth is ready—configure{" "}
-          <code className="font-mono text-[#183C32]">AUTH_GOOGLE_ID</code> and{" "}
-          <code className="font-mono text-[#183C32]">AUTH_GOOGLE_SECRET</code> in{" "}
-          <code className="font-mono text-[#183C32]">.env.local</code> to enable
-          Google Sign-In.
-        </div>
+          <form action={loginWithGoogleAction.bind(null, callbackUrl)}>
+            <Button type="submit" variant="outline" size="lg" className="w-full">
+              Continue with Google
+            </Button>
+          </form>
+        </>
       )}
 
       <p className="mt-6 text-center text-sm text-[#525e58]">
