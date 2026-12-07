@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Nike Air Jordan 1 Red And White",
+    "description": "Red and white sneakers.",
+    "price": 7999,
+    "stock": 14,
+    "category": "Fashion",
+    "subCategory": "Men Shoes",
+    "brand": "Nike",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-white/1.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Black Sun Glasses",
+    "description": "Black sunglasses for everyday wear.",
+    "price": 799,
+    "stock": 30,
+    "category": "Accessories",
+    "subCategory": "Sunglasses",
+    "brand": "Unbranded",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Black Women’s Bag",
+    "description": "A black handbag for daily essentials.",
+    "price": 1499,
+    "stock": 21,
+    "category": "Accessories",
+    "subCategory": "Bags",
+    "brand": "Unbranded",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/black-women-s-bag/1.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Apple Watch Series 4",
+    "description": "A smartwatch with activity tracking.",
+    "price": 19999,
+    "stock": 4,
+    "category": "Accessories",
+    "subCategory": "Watches",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/apple-watch-series-4-stainless/1.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Annibale Colombo Bed",
+    "description": "A bed for a modern bedroom.",
+    "price": 45999,
+    "stock": 3,
+    "category": "Home & Living",
+    "subCategory": "Furniture",
+    "brand": "Annibale Colombo",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Annibale Colombo Sofa",
+    "description": "A sofa for living spaces.",
+    "price": 54999,
+    "stock": 5,
+    "category": "Home & Living",
+    "subCategory": "Furniture",
+    "brand": "Annibale Colombo",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Bedside Table",
+    "description": "A bedside table for everyday storage.",
+    "price": 4999,
+    "stock": 15,
+    "category": "Home & Living",
+    "subCategory": "Furniture",
+    "brand": "Unbranded",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  }
+]
