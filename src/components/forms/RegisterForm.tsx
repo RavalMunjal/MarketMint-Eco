@@ -87,7 +87,7 @@ export function RegisterForm({
           name="name"
           type="text"
           label="Full Name"
-          placeholder="Raval Munjal"
+          placeholder="Enter your full name"
           autoComplete="name"
           required
           value={name}
