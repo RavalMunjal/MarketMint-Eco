@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 44" fill="none" role="img" aria-label="MarketMint logo">
+  <rect x="2" y="4" width="36" height="36" rx="8" fill="#183C32" />
+  <path d="M12 29V15L20 23L28 15V29" stroke="#F6F4EE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="20" cy="12" r="2.2" fill="#C17C48" />
+  <text x="48" y="28" fill="#183C32" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.03em">Market<tspan fill="#C17C48">Mint</tspan></text>
+</svg>
