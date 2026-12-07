@@ -1,9 +1,7 @@
 "use client";
 
-import { useActionState, useEffect, useState } from "react";
+import { useActionState, useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useSession } from "next-auth/react";
 import { AlertCircle, CheckCircle2 } from "lucide-react";
 import {
   loginWithCredentialsAction,
@@ -16,6 +14,7 @@ import type { ActionResult } from "@/types";
 interface LoginFormProps {
   callbackUrl: string;
   authError?: string;
+  registered?: boolean;
   isGoogleEnabled: boolean;
 }
 
@@ -27,26 +26,23 @@ const initialState: ActionResult<{ redirectTo?: string }> = {
 export function LoginForm({
   callbackUrl,
   authError,
+  registered = false,
   isGoogleEnabled,
 }: LoginFormProps) {
-  const router = useRouter();
-  const { update } = useSession();
   const [state, formAction, isPending] = useActionState(
     loginWithCredentialsAction,
     initialState
   );
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const hasRedirectedRef = useRef(false);
 
   useEffect(() => {
-    if (state.success && state.data?.redirectTo) {
-      const target = state.data.redirectTo;
-      update().then(() => {
-        router.replace(target);
-        router.refresh();
-      });
+    if (state.success && state.data?.redirectTo && !hasRedirectedRef.current) {
+      hasRedirectedRef.current = true;
+      window.location.assign(state.data.redirectTo);
     }
-  }, [state, router, update]);
+  }, [state]);
 
   const errorMessage =
     state.message && !state.success
@@ -71,6 +67,16 @@ export function LoginForm({
         </p>
       </div>
 
+      {registered && !state.message && (
+        <div
+          role="status"
+          className="mb-4 flex items-start gap-2.5 rounded-lg border border-[#b9cbb7] bg-[#DCE5DB] p-3 text-sm text-[#183C32]"
+        >
+          <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0" />
+          <span>Account created successfully. Sign in below to continue.</span>
+        </div>
+      )}
+
       {errorMessage && (
         <div
           role="alert"
@@ -87,7 +93,7 @@ export function LoginForm({
           className="mb-4 flex items-start gap-2.5 rounded-lg border border-[#b9cbb7] bg-[#DCE5DB] p-3 text-sm text-[#183C32]"
         >
           <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0" />
-          <span>{state.message}</span>
+          <span>{state.message} Redirecting...</span>
         </div>
       )}
 
@@ -124,10 +130,10 @@ export function LoginForm({
           type="submit"
           variant="primary"
           size="lg"
-          disabled={isPending}
+          disabled={isPending || state.success}
           className="w-full"
         >
-          {isPending ? "Signing in..." : "Sign In"}
+          {isPending || state.success ? "Signing in..." : "Sign In"}
         </Button>
       </form>
 
@@ -135,7 +141,9 @@ export function LoginForm({
         <>
           <div className="my-5 flex items-center gap-3">
             <div className="h-px flex-1 bg-[#E2E5DF]" />
-            <span className="text-xs font-medium uppercase text-[#6b7570]">or</span>
+            <span className="text-xs font-medium uppercase text-[#6b7570]">
+              or
+            </span>
             <div className="h-px flex-1 bg-[#E2E5DF]" />
           </div>
 

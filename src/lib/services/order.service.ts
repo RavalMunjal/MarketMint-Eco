@@ -202,7 +202,7 @@ export async function createOrderFromUserCart(
             stock: { $gte: totalQty },
           },
           { $inc: { stock: -totalQty } },
-          { session: session ?? undefined, new: true }
+          { session: session ?? undefined, returnDocument: "after" }
         );
 
         if (!updatedProduct) {
@@ -232,7 +232,7 @@ export async function createOrderFromUserCart(
               },
             },
             { $inc: { "variants.$.stock": -item.quantity } },
-            { session: session ?? undefined, new: true }
+            { session: session ?? undefined, returnDocument: "after" }
           );
           if (!variantUpdate) {
             throw new ServiceError(
@@ -364,7 +364,7 @@ export async function transitionOrderStatus(params: {
             },
           },
         },
-        { session: session ?? undefined, new: true }
+        { session: session ?? undefined, returnDocument: "after" }
       ).populate("user", "name email");
 
       if (!updatedOrder) {

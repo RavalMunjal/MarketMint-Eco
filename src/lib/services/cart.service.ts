@@ -197,7 +197,7 @@ export async function saveUserCart(
         })),
       },
     },
-    { upsert: true, new: true }
+    { upsert: true, returnDocument: "after" }
   );
 
   return normalized;

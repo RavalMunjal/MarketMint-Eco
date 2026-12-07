@@ -75,6 +75,7 @@ export function SessionSyncBridge() {
   const clearWishlist = useWishlistStore((s) => s.clearWishlist);
 
   const inFlightUserRef = useRef<string | null>(null);
+  const inFlightWishlistRef = useRef<string | null>(null);
 
   useEffect(() => {
     if (!cartHydrated || status === "loading") {
@@ -171,14 +172,16 @@ export function SessionSyncBridge() {
         clearWishlist();
         setSyncedWishlistUserId(null);
       }
+      inFlightWishlistRef.current = null;
       return;
     }
 
-    if (syncedWishlistUserId === userId) {
+    if (syncedWishlistUserId === userId || inFlightWishlistRef.current === userId) {
       return;
     }
 
     let cancelled = false;
+    inFlightWishlistRef.current = userId;
 
     async function syncWishlist() {
       try {
@@ -188,14 +191,17 @@ export function SessionSyncBridge() {
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ productIds: guestWishlist, mode: "merge" }),
         });
-        if (!response.ok) return;
+        if (!response.ok) {
+          inFlightWishlistRef.current = null;
+          return;
+        }
         const data = (await response.json()) as { productIds?: string[] };
         if (!cancelled && Array.isArray(data.productIds)) {
           setWishlistItems(data.productIds);
           setSyncedWishlistUserId(userId);
         }
       } catch {
-        // Ignore silent wishlist sync error
+        inFlightWishlistRef.current = null;
       }
     }
 

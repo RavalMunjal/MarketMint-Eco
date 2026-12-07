@@ -11,7 +11,11 @@ export const metadata: Metadata = {
 };
 
 interface LoginPageProps {
-  searchParams: Promise<{ callbackUrl?: string; error?: string }>;
+  searchParams: Promise<{
+    callbackUrl?: string;
+    error?: string;
+    registered?: string;
+  }>;
 }
 
 async function LoginContent({ searchParams }: LoginPageProps) {
@@ -27,6 +31,7 @@ async function LoginContent({ searchParams }: LoginPageProps) {
     <LoginForm
       callbackUrl={callbackUrl}
       authError={params.error}
+      registered={params.registered === "1"}
       isGoogleEnabled={isGoogleAuthConfigured}
     />
   );

@@ -436,7 +436,7 @@ export async function updateProductById(
   const updated = await Product.findByIdAndUpdate(
     id,
     { $set: input },
-    { new: true, runValidators: true }
+    { returnDocument: "after", runValidators: true }
   ).lean();
 
   if (!updated) {
@@ -480,7 +480,7 @@ export async function reactivateProductById(id: string): Promise<boolean> {
   const updated = await Product.findByIdAndUpdate(
     id,
     { $set: { isActive: true } },
-    { new: true }
+    { returnDocument: "after" }
   );
   return Boolean(updated);
 }

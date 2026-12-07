@@ -1,7 +1,8 @@
 "use client";
 
-import { useActionState, useState } from "react";
+import { useActionState, useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { AlertCircle, CheckCircle2 } from "lucide-react";
 import {
   loginWithGoogleAction,
@@ -25,6 +26,7 @@ export function RegisterForm({
   callbackUrl,
   isGoogleEnabled,
 }: RegisterFormProps) {
+  const router = useRouter();
   const [state, formAction, isPending] = useActionState(
     registerUserAction,
     initialState
@@ -34,6 +36,20 @@ export function RegisterForm({
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
+  const hasRedirectedRef = useRef(false);
+
+  const loginHref = `/login?registered=1${
+    callbackUrl && callbackUrl !== "/"
+      ? `&callbackUrl=${encodeURIComponent(callbackUrl)}`
+      : ""
+  }`;
+
+  useEffect(() => {
+    if (state.success && !hasRedirectedRef.current) {
+      hasRedirectedRef.current = true;
+      router.replace(loginHref);
+    }
+  }, [state.success, loginHref, router]);
 
   return (
     <div className="w-full max-w-md rounded-xl border border-[#E2E5DF] bg-white p-6 sm:p-8">
@@ -65,19 +81,7 @@ export function RegisterForm({
           className="mb-4 flex items-start gap-2.5 rounded-lg border border-[#b9cbb7] bg-[#DCE5DB] p-3 text-sm text-[#183C32]"
         >
           <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0" />
-          <div>
-            <p className="font-medium">{state.message}</p>
-            <Link
-              href={`/login${
-                callbackUrl && callbackUrl !== "/"
-                  ? `?callbackUrl=${encodeURIComponent(callbackUrl)}`
-                  : ""
-              }`}
-              className="mt-1 inline-block font-semibold underline underline-offset-4"
-            >
-              Proceed to Login
-            </Link>
-          </div>
+          <span>Account created successfully. Redirecting to login...</span>
         </div>
       )}
 
@@ -138,10 +142,10 @@ export function RegisterForm({
           type="submit"
           variant="primary"
           size="lg"
-          disabled={isPending}
+          disabled={isPending || state.success}
           className="w-full"
         >
-          {isPending ? "Creating account..." : "Create Account"}
+          {isPending || state.success ? "Creating account..." : "Create Account"}
         </Button>
       </form>
 
@@ -149,7 +153,9 @@ export function RegisterForm({
         <>
           <div className="my-5 flex items-center gap-3">
             <div className="h-px flex-1 bg-[#E2E5DF]" />
-            <span className="text-xs font-medium uppercase text-[#6b7570]">or</span>
+            <span className="text-xs font-medium uppercase text-[#6b7570]">
+              or
+            </span>
             <div className="h-px flex-1 bg-[#E2E5DF]" />
           </div>
 
