@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PackageSearch } from "lucide-react";
 import { getCachedStorefrontProducts } from "@/lib/services/product.service";
+import { formatCatalogLabel } from "@/lib/shipping";
 import { ProductCard } from "@/components/store/ProductCard";
 import { ProductSortBar } from "@/components/store/ProductSortBar";
 
@@ -68,8 +69,8 @@ async function ProductsCatalog({ searchParams }: ProductsPageProps) {
           Storefront Catalog
         </p>
         <h1 className="text-2xl font-bold text-[#183C32] sm:text-3xl">
-          {params.category ? params.category : "All Products"}
-          {params.subCategory ? ` — ${params.subCategory}` : ""}
+          {params.category ? formatCatalogLabel(params.category) : "All Products"}
+          {params.subCategory ? ` — ${formatCatalogLabel(params.subCategory)}` : ""}
         </h1>
       </div>
 

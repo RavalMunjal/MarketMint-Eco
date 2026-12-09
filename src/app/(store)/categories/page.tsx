@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, FolderOpen } from "lucide-react";
 import { getCachedCategories } from "@/lib/services/product.service";
+import { formatCatalogLabel } from "@/lib/shipping";
 import { ProductImage } from "@/components/ui/ProductImage";
 
 export const metadata: Metadata = {
@@ -56,7 +57,7 @@ export default async function CategoriesPage() {
                 </div>
                 <div className="min-w-0 flex-1">
                   <h2 className="truncate text-lg font-bold text-[#183C32]">
-                    {category.name}
+                    {formatCatalogLabel(category.name)}
                   </h2>
                   <p className="text-xs font-medium text-[#525e58]">
                     {category.count}{" "}
@@ -77,7 +78,7 @@ export default async function CategoriesPage() {
                       href={`/categories/${encodeURIComponent(category.name)}/${encodeURIComponent(sub.name)}`}
                       className="rounded-md border border-[#E2E5DF] bg-[#F6F4EE] px-2.5 py-1 text-xs font-medium text-[#202824] hover:border-[#183C32] hover:text-[#183C32]"
                     >
-                      {sub.name} ({sub.count})
+                      {formatCatalogLabel(sub.name)} ({sub.count})
                     </Link>
                   ))}
                 </div>

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { RotateCcw } from "lucide-react";
+import { formatCatalogLabel } from "@/lib/shipping";
 import type { FilterOptionsResult } from "@/lib/services/product.service";
 
 interface ProductFiltersSidebarProps {
@@ -114,7 +115,7 @@ export function ProductFiltersSidebar({ options }: ProductFiltersSidebarProps) {
                     : "text-[#202824] hover:bg-[#F6F4EE]"
                 }`}
               >
-                {cat}
+                {formatCatalogLabel(cat)}
               </button>
             ))}
           </div>
@@ -150,7 +151,7 @@ export function ProductFiltersSidebar({ options }: ProductFiltersSidebarProps) {
                     : "text-[#202824] hover:bg-[#F6F4EE]"
                 }`}
               >
-                {sub}
+                {formatCatalogLabel(sub)}
               </button>
             ))}
           </div>

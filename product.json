@@ -1,62 +1,15 @@
 [
   {
-    "name": "Nike Air Jordan 1 Red And White",
-    "description": "Red and white sneakers.",
-    "price": 7999,
-    "stock": 14,
-    "category": "Fashion",
-    "subCategory": "Men Shoes",
-    "brand": "Nike",
-    "images": [
-      "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/1.webp"
-    ],
-    "variants": [],
-    "rating": 0,
-    "numReviews": 0,
-    "isActive": true
-  },
-  {
-    "name": "Black Sun Glasses",
-    "description": "Black sunglasses for everyday wear.",
-    "price": 799,
-    "stock": 30,
-    "category": "Accessories",
-    "subCategory": "Sunglasses",
-    "brand": "Unbranded",
-    "images": [
-      "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp"
-    ],
-    "variants": [],
-    "rating": 0,
-    "numReviews": 0,
-    "isActive": true
-  },
-  {
-    "name": "Black Women’s Bag",
-    "description": "A black handbag for daily essentials.",
-    "price": 1499,
-    "stock": 21,
-    "category": "Accessories",
-    "subCategory": "Bags",
-    "brand": "Unbranded",
-    "images": [
-      "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/1.webp"
-    ],
-    "variants": [],
-    "rating": 0,
-    "numReviews": 0,
-    "isActive": true
-  },
-  {
-    "name": "Apple Watch Series 4",
-    "description": "A smartwatch with activity tracking.",
-    "price": 19999,
-    "stock": 4,
-    "category": "Accessories",
-    "subCategory": "Watches",
+    "id": 1,
+    "name": "iPhone 5s",
+    "description": "iPhone 5s is part of the MarketMint mobile collection.",
+    "price": 8999,
+    "stock": 19,
+    "category": "electronics",
+    "subCategory": "mobile",
     "brand": "Apple",
     "images": [
-      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp"
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp"
     ],
     "variants": [],
     "rating": 0,
@@ -64,15 +17,203 @@
     "isActive": true
   },
   {
-    "name": "Annibale Colombo Bed",
-    "description": "A bed for a modern bedroom.",
-    "price": 45999,
+    "id": 2,
+    "name": "iPhone 6",
+    "description": "iPhone 6 is part of the MarketMint mobile collection.",
+    "price": 12999,
+    "stock": 26,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 3,
+    "name": "iPhone 13 Pro",
+    "description": "iPhone 13 Pro is part of the MarketMint mobile collection.",
+    "price": 59999,
+    "stock": 33,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 4,
+    "name": "iPhone X",
+    "description": "iPhone X is part of the MarketMint mobile collection.",
+    "price": 24999,
+    "stock": 40,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 5,
+    "name": "Oppo A57",
+    "description": "Oppo A57 is part of the MarketMint mobile collection.",
+    "price": 13999,
+    "stock": 47,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Oppo",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 6,
+    "name": "Oppo F19 Pro Plus",
+    "description": "Oppo F19 Pro Plus is part of the MarketMint mobile collection.",
+    "price": 21999,
+    "stock": 54,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Oppo",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 7,
+    "name": "Oppo K1",
+    "description": "Oppo K1 is part of the MarketMint mobile collection.",
+    "price": 12999,
+    "stock": 61,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Oppo",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 8,
+    "name": "Realme C35",
+    "description": "Realme C35 is part of the MarketMint mobile collection.",
+    "price": 11999,
+    "stock": 68,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Realme",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 9,
+    "name": "Realme X",
+    "description": "Realme X is part of the MarketMint mobile collection.",
+    "price": 15999,
+    "stock": 75,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Realme",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 10,
+    "name": "Realme XT",
+    "description": "Realme XT is part of the MarketMint mobile collection.",
+    "price": 16999,
+    "stock": 17,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Realme",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 11,
+    "name": "Samsung Galaxy S8",
+    "description": "Samsung Galaxy S8 is part of the MarketMint mobile collection.",
+    "price": 15999,
+    "stock": 24,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Samsung",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 12,
+    "name": "Samsung Galaxy S10",
+    "description": "Samsung Galaxy S10 is part of the MarketMint mobile collection.",
+    "price": 26999,
+    "stock": 31,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Samsung",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 13,
+    "name": "Vivo S1",
+    "description": "Vivo S1 is part of the MarketMint mobile collection.",
+    "price": 14999,
     "stock": 3,
-    "category": "Home & Living",
-    "subCategory": "Furniture",
-    "brand": "Annibale Colombo",
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Vivo",
     "images": [
-      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp"
+      "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp"
     ],
     "variants": [],
     "rating": 0,
@@ -80,15 +221,16 @@
     "isActive": true
   },
   {
-    "name": "Annibale Colombo Sofa",
-    "description": "A sofa for living spaces.",
-    "price": 54999,
-    "stock": 5,
-    "category": "Home & Living",
-    "subCategory": "Furniture",
-    "brand": "Annibale Colombo",
+    "id": 14,
+    "name": "Vivo V9",
+    "description": "Vivo V9 is part of the MarketMint mobile collection.",
+    "price": 13999,
+    "stock": 45,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Vivo",
     "images": [
-      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp"
+      "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp"
     ],
     "variants": [],
     "rating": 0,
@@ -96,15 +238,4775 @@
     "isActive": true
   },
   {
-    "name": "Bedside Table",
-    "description": "A bedside table for everyday storage.",
-    "price": 4999,
+    "id": 15,
+    "name": "Vivo X21",
+    "description": "Vivo X21 is part of the MarketMint mobile collection.",
+    "price": 18999,
+    "stock": 52,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Vivo",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 16,
+    "name": "Apple MacBook Pro 14 Inch Space Grey",
+    "description": "Apple MacBook Pro 14 Inch Space Grey is part of the MarketMint laptops collection.",
+    "price": 149999,
+    "stock": 59,
+    "category": "electronics",
+    "subCategory": "laptops",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 17,
+    "name": "Asus Zenbook Pro Dual Screen Laptop",
+    "description": "Asus Zenbook Pro Dual Screen Laptop is part of the MarketMint laptops collection.",
+    "price": 129999,
+    "stock": 0,
+    "category": "electronics",
+    "subCategory": "laptops",
+    "brand": "Asus",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 18,
+    "name": "Huawei Matebook X Pro",
+    "description": "Huawei Matebook X Pro is part of the MarketMint laptops collection.",
+    "price": 89999,
+    "stock": 73,
+    "category": "electronics",
+    "subCategory": "laptops",
+    "brand": "Huawei",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 19,
+    "name": "Lenovo Yoga 920",
+    "description": "Lenovo Yoga 920 is part of the MarketMint laptops collection.",
+    "price": 79999,
     "stock": 15,
-    "category": "Home & Living",
-    "subCategory": "Furniture",
-    "brand": "Unbranded",
+    "category": "electronics",
+    "subCategory": "laptops",
+    "brand": "Lenovo",
     "images": [
-      "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp"
+      "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 20,
+    "name": "New DELL XPS 13 9300 Laptop",
+    "description": "New DELL XPS 13 9300 Laptop is part of the MarketMint laptops collection.",
+    "price": 99999,
+    "stock": 22,
+    "category": "electronics",
+    "subCategory": "laptops",
+    "brand": "Dell",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 21,
+    "name": "Amazon Echo Plus",
+    "description": "Amazon Echo Plus is part of the MarketMint accessories collection.",
+    "price": 7999,
+    "stock": 29,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Amazon",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 22,
+    "name": "Apple AirPods",
+    "description": "Apple AirPods is part of the MarketMint accessories collection.",
+    "price": 12999,
+    "stock": 36,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 23,
+    "name": "Apple AirPods Max Silver",
+    "description": "Apple AirPods Max Silver is part of the MarketMint accessories collection.",
+    "price": 54999,
+    "stock": 43,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 24,
+    "name": "Apple Airpower Wireless Charger",
+    "description": "Apple Airpower Wireless Charger is part of the MarketMint accessories collection.",
+    "price": 4999,
+    "stock": 50,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 25,
+    "name": "Apple HomePod Mini Cosmic Grey",
+    "description": "Apple HomePod Mini Cosmic Grey is part of the MarketMint accessories collection.",
+    "price": 9999,
+    "stock": 57,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 26,
+    "name": "Apple iPhone Charger",
+    "description": "Apple iPhone Charger is part of the MarketMint accessories collection.",
+    "price": 1999,
+    "stock": 3,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 27,
+    "name": "Apple MagSafe Battery Pack",
+    "description": "Apple MagSafe Battery Pack is part of the MarketMint accessories collection.",
+    "price": 8999,
+    "stock": 71,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 28,
+    "name": "Apple Watch Series 4 Gold",
+    "description": "Apple Watch Series 4 Gold is part of the MarketMint accessories collection.",
+    "price": 24999,
+    "stock": 13,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 29,
+    "name": "Beats Flex Wireless Earphones",
+    "description": "Beats Flex Wireless Earphones is part of the MarketMint accessories collection.",
+    "price": 4999,
+    "stock": 20,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Beats",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 30,
+    "name": "iPhone 12 Silicone Case with MagSafe Plum",
+    "description": "iPhone 12 Silicone Case with MagSafe Plum is part of the MarketMint accessories collection.",
+    "price": 3999,
+    "stock": 27,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 31,
+    "name": "Monopod",
+    "description": "Monopod is part of the MarketMint accessories collection.",
+    "price": 799,
+    "stock": 34,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 32,
+    "name": "Selfie Lamp with iPhone",
+    "description": "Selfie Lamp with iPhone is part of the MarketMint accessories collection.",
+    "price": 1299,
+    "stock": 41,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 33,
+    "name": "Selfie Stick Monopod",
+    "description": "Selfie Stick Monopod is part of the MarketMint accessories collection.",
+    "price": 599,
+    "stock": 48,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 34,
+    "name": "TV Studio Camera Pedestal",
+    "description": "TV Studio Camera Pedestal is part of the MarketMint accessories collection.",
+    "price": 24999,
+    "stock": 0,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 35,
+    "name": "Blue & Black Check Shirt",
+    "description": "Blue & Black Check Shirt is part of the MarketMint mens shirts collection.",
+    "price": 1299,
+    "stock": 62,
+    "category": "fashion",
+    "subCategory": "mens-shirts",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/thumbnail.webp"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 36,
+    "name": "Gigabyte Aorus Men Tshirt",
+    "description": "Gigabyte Aorus Men Tshirt is part of the MarketMint mens shirts collection.",
+    "price": 999,
+    "stock": 69,
+    "category": "fashion",
+    "subCategory": "mens-shirts",
+    "brand": "Gigabyte",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/thumbnail.webp"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 37,
+    "name": "Man Plaid Shirt",
+    "description": "Man Plaid Shirt is part of the MarketMint mens shirts collection.",
+    "price": 1199,
+    "stock": 76,
+    "category": "fashion",
+    "subCategory": "mens-shirts",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/thumbnail.webp"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 38,
+    "name": "Men Check Shirt",
+    "description": "Men Check Shirt is part of the MarketMint mens shirts collection.",
+    "price": 1399,
+    "stock": 18,
+    "category": "fashion",
+    "subCategory": "mens-shirts",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 39,
+    "name": "Nike Air Jordan 1 Red And Black",
+    "description": "Nike Air Jordan 1 Red And Black is part of the MarketMint mens shoes collection.",
+    "price": 8999,
+    "stock": 3,
+    "category": "fashion",
+    "subCategory": "mens-shoes",
+    "brand": "Nike",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp"
+    ],
+    "variants": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 40,
+    "name": "Nike Baseball Cleats",
+    "description": "Nike Baseball Cleats is part of the MarketMint mens shoes collection.",
+    "price": 6499,
+    "stock": 32,
+    "category": "fashion",
+    "subCategory": "mens-shoes",
+    "brand": "Nike",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/thumbnail.webp"
+    ],
+    "variants": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 41,
+    "name": "Puma Future Rider Trainers",
+    "description": "Puma Future Rider Trainers is part of the MarketMint mens shoes collection.",
+    "price": 4999,
+    "stock": 39,
+    "category": "fashion",
+    "subCategory": "mens-shoes",
+    "brand": "Puma",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/thumbnail.webp"
+    ],
+    "variants": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 42,
+    "name": "Sports Sneakers Off White Red",
+    "description": "Sports Sneakers Off White Red is part of the MarketMint mens shoes collection.",
+    "price": 2299,
+    "stock": 46,
+    "category": "fashion",
+    "subCategory": "mens-shoes",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp"
+    ],
+    "variants": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 43,
+    "name": "Brown Leather Belt Watch",
+    "description": "Brown Leather Belt Watch is part of the MarketMint mens watches collection.",
+    "price": 1999,
+    "stock": 53,
+    "category": "fashion",
+    "subCategory": "mens-watches",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 44,
+    "name": "Longines Master Collection",
+    "description": "Longines Master Collection is part of the MarketMint mens watches collection.",
+    "price": 119999,
+    "stock": 60,
+    "category": "fashion",
+    "subCategory": "mens-watches",
+    "brand": "Longines",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 45,
+    "name": "Rolex Cellini Date Black Dial",
+    "description": "Rolex Cellini Date Black Dial is part of the MarketMint mens watches collection.",
+    "price": 399999,
+    "stock": 67,
+    "category": "fashion",
+    "subCategory": "mens-watches",
+    "brand": "Rolex",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 46,
+    "name": "Rolex Cellini Moonphase",
+    "description": "Rolex Cellini Moonphase is part of the MarketMint mens watches collection.",
+    "price": 499999,
+    "stock": 74,
+    "category": "fashion",
+    "subCategory": "mens-watches",
+    "brand": "Rolex",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 47,
+    "name": "Rolex Datejust",
+    "description": "Rolex Datejust is part of the MarketMint mens watches collection.",
+    "price": 449999,
+    "stock": 16,
+    "category": "fashion",
+    "subCategory": "mens-watches",
+    "brand": "Rolex",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 48,
+    "name": "Rolex Submariner Watch",
+    "description": "Rolex Submariner Watch is part of the MarketMint mens watches collection.",
+    "price": 599999,
+    "stock": 23,
+    "category": "fashion",
+    "subCategory": "mens-watches",
+    "brand": "Rolex",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 49,
+    "name": "Black Women's Gown",
+    "description": "Black Women's Gown is part of the MarketMint womens dresses collection.",
+    "price": 2499,
+    "stock": 30,
+    "category": "fashion",
+    "subCategory": "womens-dresses",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/thumbnail.webp"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 50,
+    "name": "Corset Leather With Skirt",
+    "description": "Corset Leather With Skirt is part of the MarketMint womens dresses collection.",
+    "price": 1999,
+    "stock": 37,
+    "category": "fashion",
+    "subCategory": "womens-dresses",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/thumbnail.webp"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 51,
+    "name": "Corset With Black Skirt",
+    "description": "Corset With Black Skirt is part of the MarketMint womens dresses collection.",
+    "price": 1899,
+    "stock": 0,
+    "category": "fashion",
+    "subCategory": "womens-dresses",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/thumbnail.webp"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 52,
+    "name": "Dress Pea",
+    "description": "Dress Pea is part of the MarketMint womens dresses collection.",
+    "price": 1499,
+    "stock": 3,
+    "category": "fashion",
+    "subCategory": "womens-dresses",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/thumbnail.webp"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 53,
+    "name": "Green and Black Dress",
+    "description": "Green and Black Dress is part of the MarketMint womens dresses collection.",
+    "price": 1799,
+    "stock": 58,
+    "category": "fashion",
+    "subCategory": "womens-dresses",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/thumbnail.webp"
+    ],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 54,
+    "name": "Blue Women's Handbag",
+    "description": "Blue Women's Handbag is part of the MarketMint womens bags collection.",
+    "price": 1499,
+    "stock": 65,
+    "category": "fashion",
+    "subCategory": "womens-bags",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 55,
+    "name": "Heshe Women's Leather Bag",
+    "description": "Heshe Women's Leather Bag is part of the MarketMint womens bags collection.",
+    "price": 2999,
+    "stock": 72,
+    "category": "fashion",
+    "subCategory": "womens-bags",
+    "brand": "Heshe",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 56,
+    "name": "Prada Women Bag",
+    "description": "Prada Women Bag is part of the MarketMint womens bags collection.",
+    "price": 59999,
+    "stock": 14,
+    "category": "fashion",
+    "subCategory": "womens-bags",
+    "brand": "Prada",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 57,
+    "name": "White Faux Leather Backpack",
+    "description": "White Faux Leather Backpack is part of the MarketMint womens bags collection.",
+    "price": 1999,
+    "stock": 21,
+    "category": "fashion",
+    "subCategory": "womens-bags",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 58,
+    "name": "Women Handbag Black",
+    "description": "Women Handbag Black is part of the MarketMint womens bags collection.",
+    "price": 1599,
+    "stock": 28,
+    "category": "fashion",
+    "subCategory": "womens-bags",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 59,
+    "name": "Black & Brown Slipper",
+    "description": "Black & Brown Slipper is part of the MarketMint womens shoes collection.",
+    "price": 799,
+    "stock": 35,
+    "category": "fashion",
+    "subCategory": "womens-shoes",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/thumbnail.webp"
+    ],
+    "variants": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 60,
+    "name": "Calvin Klein Heel Shoes",
+    "description": "Calvin Klein Heel Shoes is part of the MarketMint womens shoes collection.",
+    "price": 4999,
+    "stock": 42,
+    "category": "fashion",
+    "subCategory": "womens-shoes",
+    "brand": "Calvin Klein",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/thumbnail.webp"
+    ],
+    "variants": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 61,
+    "name": "Golden Shoes Woman",
+    "description": "Golden Shoes Woman is part of the MarketMint womens shoes collection.",
+    "price": 1999,
+    "stock": 49,
+    "category": "fashion",
+    "subCategory": "womens-shoes",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/thumbnail.webp"
+    ],
+    "variants": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 62,
+    "name": "Pampi Shoes",
+    "description": "Pampi Shoes is part of the MarketMint womens shoes collection.",
+    "price": 1499,
+    "stock": 56,
+    "category": "fashion",
+    "subCategory": "womens-shoes",
+    "brand": "Pampi",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/thumbnail.webp"
+    ],
+    "variants": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 63,
+    "name": "Red Shoes",
+    "description": "Red Shoes is part of the MarketMint womens shoes collection.",
+    "price": 1699,
+    "stock": 63,
+    "category": "fashion",
+    "subCategory": "womens-shoes",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/thumbnail.webp"
+    ],
+    "variants": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 64,
+    "name": "Green Crystal Earring",
+    "description": "Green Crystal Earring is part of the MarketMint womens jewellery collection.",
+    "price": 699,
+    "stock": 70,
+    "category": "fashion",
+    "subCategory": "womens-jewellery",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 65,
+    "name": "Heart Drop Earrings",
+    "description": "Heart Drop Earrings is part of the MarketMint womens jewellery collection.",
+    "price": 599,
+    "stock": 3,
+    "category": "fashion",
+    "subCategory": "womens-jewellery",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 66,
+    "name": "Silver Ring Set Women",
+    "description": "Silver Ring Set Women is part of the MarketMint womens jewellery collection.",
+    "price": 999,
+    "stock": 19,
+    "category": "fashion",
+    "subCategory": "womens-jewellery",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 67,
+    "name": "IWC Ingenieur Automatic Steel",
+    "description": "IWC Ingenieur Automatic Steel is part of the MarketMint womens watches collection.",
+    "price": 179999,
+    "stock": 26,
+    "category": "fashion",
+    "subCategory": "womens-watches",
+    "brand": "IWC",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 68,
+    "name": "Rolex Datejust Women",
+    "description": "Rolex Datejust Women is part of the MarketMint womens watches collection.",
+    "price": 399999,
+    "stock": 0,
+    "category": "fashion",
+    "subCategory": "womens-watches",
+    "brand": "Rolex",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 69,
+    "name": "Watch Gold for Women",
+    "description": "Watch Gold for Women is part of the MarketMint womens watches collection.",
+    "price": 1999,
+    "stock": 40,
+    "category": "fashion",
+    "subCategory": "womens-watches",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 70,
+    "name": "Women's Wrist Watch",
+    "description": "Women's Wrist Watch is part of the MarketMint womens watches collection.",
+    "price": 1499,
+    "stock": 47,
+    "category": "fashion",
+    "subCategory": "womens-watches",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 71,
+    "name": "Women's Wrist Watch Black",
+    "description": "Women's Wrist Watch Black is part of the MarketMint womens watches collection.",
+    "price": 1599,
+    "stock": 54,
+    "category": "fashion",
+    "subCategory": "womens-watches",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 72,
+    "name": "Black Sun Glasses",
+    "description": "Black Sun Glasses is part of the MarketMint sunglasses collection.",
+    "price": 899,
+    "stock": 61,
+    "category": "fashion",
+    "subCategory": "sunglasses",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 73,
+    "name": "Classic Sun Glasses",
+    "description": "Classic Sun Glasses is part of the MarketMint sunglasses collection.",
+    "price": 999,
+    "stock": 68,
+    "category": "fashion",
+    "subCategory": "sunglasses",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 74,
+    "name": "Green and Black Glasses",
+    "description": "Green and Black Glasses is part of the MarketMint sunglasses collection.",
+    "price": 1099,
+    "stock": 75,
+    "category": "fashion",
+    "subCategory": "sunglasses",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 75,
+    "name": "Party Glasses",
+    "description": "Party Glasses is part of the MarketMint sunglasses collection.",
+    "price": 599,
+    "stock": 17,
+    "category": "fashion",
+    "subCategory": "sunglasses",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 76,
+    "name": "Sunglasses",
+    "description": "Sunglasses is part of the MarketMint sunglasses collection.",
+    "price": 799,
+    "stock": 24,
+    "category": "fashion",
+    "subCategory": "sunglasses",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 77,
+    "name": "Essence Mascara Lash Princess",
+    "description": "Essence Mascara Lash Princess is part of the MarketMint makeup collection.",
+    "price": 499,
+    "stock": 31,
+    "category": "beauty",
+    "subCategory": "makeup",
+    "brand": "Essence",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 78,
+    "name": "Eyeshadow Palette with Mirror",
+    "description": "Eyeshadow Palette with Mirror is part of the MarketMint makeup collection.",
+    "price": 899,
+    "stock": 3,
+    "category": "beauty",
+    "subCategory": "makeup",
+    "brand": "Glamour Beauty",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 79,
+    "name": "Powder Canister",
+    "description": "Powder Canister is part of the MarketMint makeup collection.",
+    "price": 599,
+    "stock": 45,
+    "category": "beauty",
+    "subCategory": "makeup",
+    "brand": "Velvet Touch",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 80,
+    "name": "Red Lipstick",
+    "description": "Red Lipstick is part of the MarketMint makeup collection.",
+    "price": 449,
+    "stock": 52,
+    "category": "beauty",
+    "subCategory": "makeup",
+    "brand": "Chic Cosmetics",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 81,
+    "name": "Red Nail Polish",
+    "description": "Red Nail Polish is part of the MarketMint makeup collection.",
+    "price": 299,
+    "stock": 59,
+    "category": "beauty",
+    "subCategory": "makeup",
+    "brand": "Nail Couture",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 82,
+    "name": "Calvin Klein CK One",
+    "description": "Calvin Klein CK One is part of the MarketMint fragrances collection.",
+    "price": 3499,
+    "stock": 66,
+    "category": "beauty",
+    "subCategory": "fragrances",
+    "brand": "Calvin Klein",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 83,
+    "name": "Chanel Coco Noir Eau De",
+    "description": "Chanel Coco Noir Eau De is part of the MarketMint fragrances collection.",
+    "price": 10999,
+    "stock": 73,
+    "category": "beauty",
+    "subCategory": "fragrances",
+    "brand": "Chanel",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 84,
+    "name": "Dior J'adore",
+    "description": "Dior J'adore is part of the MarketMint fragrances collection.",
+    "price": 9999,
+    "stock": 15,
+    "category": "beauty",
+    "subCategory": "fragrances",
+    "brand": "Dior",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 85,
+    "name": "Dolce Shine Eau de",
+    "description": "Dolce Shine Eau de is part of the MarketMint fragrances collection.",
+    "price": 7499,
+    "stock": 0,
+    "category": "beauty",
+    "subCategory": "fragrances",
+    "brand": "Dolce & Gabbana",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 86,
+    "name": "Gucci Bloom Eau de",
+    "description": "Gucci Bloom Eau de is part of the MarketMint fragrances collection.",
+    "price": 8999,
+    "stock": 29,
+    "category": "beauty",
+    "subCategory": "fragrances",
+    "brand": "Gucci",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 87,
+    "name": "Annibale Colombo Bed",
+    "description": "Annibale Colombo Bed is part of the MarketMint furniture collection.",
+    "price": 89999,
+    "stock": 36,
+    "category": "home-living",
+    "subCategory": "furniture",
+    "brand": "Annibale Colombo",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 88,
+    "name": "Annibale Colombo Sofa",
+    "description": "Annibale Colombo Sofa is part of the MarketMint furniture collection.",
+    "price": 109999,
+    "stock": 43,
+    "category": "home-living",
+    "subCategory": "furniture",
+    "brand": "Annibale Colombo",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 89,
+    "name": "Bedside Table African Cherry",
+    "description": "Bedside Table African Cherry is part of the MarketMint furniture collection.",
+    "price": 8999,
+    "stock": 50,
+    "category": "home-living",
+    "subCategory": "furniture",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 90,
+    "name": "Knoll Saarinen Executive Conference Chair",
+    "description": "Knoll Saarinen Executive Conference Chair is part of the MarketMint furniture collection.",
+    "price": 34999,
+    "stock": 57,
+    "category": "home-living",
+    "subCategory": "furniture",
+    "brand": "Knoll",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 91,
+    "name": "Wooden Bathroom Sink With Mirror",
+    "description": "Wooden Bathroom Sink With Mirror is part of the MarketMint furniture collection.",
+    "price": 14999,
+    "stock": 3,
+    "category": "home-living",
+    "subCategory": "furniture",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 92,
+    "name": "Decoration Swing",
+    "description": "Decoration Swing is part of the MarketMint decoration collection.",
+    "price": 3999,
+    "stock": 71,
+    "category": "home-living",
+    "subCategory": "decoration",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 93,
+    "name": "Family Tree Photo Frame",
+    "description": "Family Tree Photo Frame is part of the MarketMint decoration collection.",
+    "price": 999,
+    "stock": 13,
+    "category": "home-living",
+    "subCategory": "decoration",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 94,
+    "name": "House Showpiece Plant",
+    "description": "House Showpiece Plant is part of the MarketMint decoration collection.",
+    "price": 599,
+    "stock": 20,
+    "category": "home-living",
+    "subCategory": "decoration",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 95,
+    "name": "Plant Pot",
+    "description": "Plant Pot is part of the MarketMint decoration collection.",
+    "price": 499,
+    "stock": 27,
+    "category": "home-living",
+    "subCategory": "decoration",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 96,
+    "name": "Table Lamp",
+    "description": "Table Lamp is part of the MarketMint decoration collection.",
+    "price": 1499,
+    "stock": 34,
+    "category": "home-living",
+    "subCategory": "decoration",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 97,
+    "name": "Bamboo Spatula",
+    "description": "Bamboo Spatula is part of the MarketMint kitchen collection.",
+    "price": 249,
+    "stock": 41,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 98,
+    "name": "Black Aluminium Cup",
+    "description": "Black Aluminium Cup is part of the MarketMint kitchen collection.",
+    "price": 399,
+    "stock": 48,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 99,
+    "name": "Black Whisk",
+    "description": "Black Whisk is part of the MarketMint kitchen collection.",
+    "price": 299,
+    "stock": 55,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 100,
+    "name": "Boxed Blender",
+    "description": "Boxed Blender is part of the MarketMint kitchen collection.",
+    "price": 2999,
+    "stock": 62,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 101,
+    "name": "Carbon Steel Wok",
+    "description": "Carbon Steel Wok is part of the MarketMint kitchen collection.",
+    "price": 1599,
+    "stock": 69,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 102,
+    "name": "Chopping Board",
+    "description": "Chopping Board is part of the MarketMint kitchen collection.",
+    "price": 499,
+    "stock": 0,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 103,
+    "name": "Citrus Squeezer Yellow",
+    "description": "Citrus Squeezer Yellow is part of the MarketMint kitchen collection.",
+    "price": 399,
+    "stock": 18,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 104,
+    "name": "Egg Slicer",
+    "description": "Egg Slicer is part of the MarketMint kitchen collection.",
+    "price": 299,
+    "stock": 3,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 105,
+    "name": "Electric Stove",
+    "description": "Electric Stove is part of the MarketMint kitchen collection.",
+    "price": 3499,
+    "stock": 32,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 106,
+    "name": "Fine Mesh Strainer",
+    "description": "Fine Mesh Strainer is part of the MarketMint kitchen collection.",
+    "price": 349,
+    "stock": 39,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 107,
+    "name": "Fork",
+    "description": "Fork is part of the MarketMint kitchen collection.",
+    "price": 149,
+    "stock": 46,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 108,
+    "name": "Glass",
+    "description": "Glass is part of the MarketMint kitchen collection.",
+    "price": 249,
+    "stock": 53,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 109,
+    "name": "Grater Black",
+    "description": "Grater Black is part of the MarketMint kitchen collection.",
+    "price": 399,
+    "stock": 60,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/grater-black/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 110,
+    "name": "Hand Blender",
+    "description": "Hand Blender is part of the MarketMint kitchen collection.",
+    "price": 1799,
+    "stock": 67,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/hand-blender/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 111,
+    "name": "Ice Cube Tray",
+    "description": "Ice Cube Tray is part of the MarketMint kitchen collection.",
+    "price": 199,
+    "stock": 74,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 112,
+    "name": "Kitchen Sieve",
+    "description": "Kitchen Sieve is part of the MarketMint kitchen collection.",
+    "price": 299,
+    "stock": 16,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 113,
+    "name": "Knife",
+    "description": "Knife is part of the MarketMint kitchen collection.",
+    "price": 599,
+    "stock": 23,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 114,
+    "name": "Lunch Box",
+    "description": "Lunch Box is part of the MarketMint kitchen collection.",
+    "price": 799,
+    "stock": 30,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 115,
+    "name": "Microwave Oven",
+    "description": "Microwave Oven is part of the MarketMint kitchen collection.",
+    "price": 6999,
+    "stock": 37,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 116,
+    "name": "Mug Tree Stand",
+    "description": "Mug Tree Stand is part of the MarketMint kitchen collection.",
+    "price": 899,
+    "stock": 44,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 117,
+    "name": "Pan",
+    "description": "Pan is part of the MarketMint kitchen collection.",
+    "price": 1199,
+    "stock": 3,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/pan/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 118,
+    "name": "Plate",
+    "description": "Plate is part of the MarketMint kitchen collection.",
+    "price": 399,
+    "stock": 58,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 119,
+    "name": "Red Tongs",
+    "description": "Red Tongs is part of the MarketMint kitchen collection.",
+    "price": 299,
+    "stock": 0,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 120,
+    "name": "Silver Pot With Glass Cap",
+    "description": "Silver Pot With Glass Cap is part of the MarketMint kitchen collection.",
+    "price": 1499,
+    "stock": 72,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 121,
+    "name": "Slotted Turner",
+    "description": "Slotted Turner is part of the MarketMint kitchen collection.",
+    "price": 249,
+    "stock": 14,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 122,
+    "name": "Spice Rack",
+    "description": "Spice Rack is part of the MarketMint kitchen collection.",
+    "price": 999,
+    "stock": 21,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 123,
+    "name": "Spoon",
+    "description": "Spoon is part of the MarketMint kitchen collection.",
+    "price": 149,
+    "stock": 28,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 124,
+    "name": "Tray",
+    "description": "Tray is part of the MarketMint kitchen collection.",
+    "price": 499,
+    "stock": 35,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/tray/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 125,
+    "name": "Wooden Rolling Pin",
+    "description": "Wooden Rolling Pin is part of the MarketMint kitchen collection.",
+    "price": 299,
+    "stock": 42,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 126,
+    "name": "Yellow Peeler",
+    "description": "Yellow Peeler is part of the MarketMint kitchen collection.",
+    "price": 199,
+    "stock": 49,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 127,
+    "name": "Apple",
+    "description": "Apple is part of the MarketMint fresh food collection.",
+    "price": 149,
+    "stock": 56,
+    "category": "grocery",
+    "subCategory": "fresh-food",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 128,
+    "name": "Cucumber",
+    "description": "Cucumber is part of the MarketMint fresh food collection.",
+    "price": 49,
+    "stock": 63,
+    "category": "grocery",
+    "subCategory": "fresh-food",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/cucumber/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 129,
+    "name": "Green Bell Pepper",
+    "description": "Green Bell Pepper is part of the MarketMint fresh food collection.",
+    "price": 99,
+    "stock": 70,
+    "category": "grocery",
+    "subCategory": "fresh-food",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 130,
+    "name": "Kiwi",
+    "description": "Kiwi is part of the MarketMint fresh food collection.",
+    "price": 179,
+    "stock": 3,
+    "category": "grocery",
+    "subCategory": "fresh-food",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/kiwi/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 131,
+    "name": "Lemon",
+    "description": "Lemon is part of the MarketMint fresh food collection.",
+    "price": 49,
+    "stock": 19,
+    "category": "grocery",
+    "subCategory": "fresh-food",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/lemon/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 132,
+    "name": "Potato",
+    "description": "Potato is part of the MarketMint fresh food collection.",
+    "price": 39,
+    "stock": 26,
+    "category": "grocery",
+    "subCategory": "fresh-food",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/potatoes/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 133,
+    "name": "Strawberry",
+    "description": "Strawberry is part of the MarketMint fresh food collection.",
+    "price": 199,
+    "stock": 33,
+    "category": "grocery",
+    "subCategory": "fresh-food",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/strawberry/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 134,
+    "name": "Tomato",
+    "description": "Tomato is part of the MarketMint fresh food collection.",
+    "price": 59,
+    "stock": 40,
+    "category": "grocery",
+    "subCategory": "fresh-food",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 135,
+    "name": "Honey Jar",
+    "description": "Honey Jar is part of the MarketMint pantry collection.",
+    "price": 399,
+    "stock": 47,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/honey-jar/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 136,
+    "name": "Juice",
+    "description": "Juice is part of the MarketMint pantry collection.",
+    "price": 129,
+    "stock": 0,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/juice/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 137,
+    "name": "Milk",
+    "description": "Milk is part of the MarketMint pantry collection.",
+    "price": 69,
+    "stock": 61,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/milk/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 138,
+    "name": "Mulberry",
+    "description": "Mulberry is part of the MarketMint pantry collection.",
+    "price": 199,
+    "stock": 68,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/mulberry/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 139,
+    "name": "Nescafe Coffee",
+    "description": "Nescafe Coffee is part of the MarketMint pantry collection.",
+    "price": 399,
+    "stock": 75,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "Nescafe",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 140,
+    "name": "Rice",
+    "description": "Rice is part of the MarketMint pantry collection.",
+    "price": 199,
+    "stock": 17,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/rice/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 141,
+    "name": "Soft Drinks",
+    "description": "Soft Drinks is part of the MarketMint pantry collection.",
+    "price": 49,
+    "stock": 24,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 142,
+    "name": "Tissue Paper Box",
+    "description": "Tissue Paper Box is part of the MarketMint pantry collection.",
+    "price": 99,
+    "stock": 31,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 143,
+    "name": "Water",
+    "description": "Water is part of the MarketMint pantry collection.",
+    "price": 29,
+    "stock": 3,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/water/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 144,
+    "name": "American Football",
+    "description": "American Football is part of the MarketMint sports equipment collection.",
+    "price": 999,
+    "stock": 45,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 145,
+    "name": "Baseball Ball",
+    "description": "Baseball Ball is part of the MarketMint sports equipment collection.",
+    "price": 399,
+    "stock": 52,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 146,
+    "name": "Baseball Glove",
+    "description": "Baseball Glove is part of the MarketMint sports equipment collection.",
+    "price": 1299,
+    "stock": 59,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 147,
+    "name": "Basketball",
+    "description": "Basketball is part of the MarketMint sports equipment collection.",
+    "price": 1299,
+    "stock": 66,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 148,
+    "name": "Basketball Rim",
+    "description": "Basketball Rim is part of the MarketMint sports equipment collection.",
+    "price": 2499,
+    "stock": 73,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 149,
+    "name": "Cricket Ball",
+    "description": "Cricket Ball is part of the MarketMint sports equipment collection.",
+    "price": 349,
+    "stock": 15,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 150,
+    "name": "Cricket Bat",
+    "description": "Cricket Bat is part of the MarketMint sports equipment collection.",
+    "price": 1999,
+    "stock": 22,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 151,
+    "name": "Cricket Helmet",
+    "description": "Cricket Helmet is part of the MarketMint sports equipment collection.",
+    "price": 1499,
+    "stock": 29,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 152,
+    "name": "Cricket Wicket",
+    "description": "Cricket Wicket is part of the MarketMint sports equipment collection.",
+    "price": 899,
+    "stock": 36,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 153,
+    "name": "Feather Shuttlecock",
+    "description": "Feather Shuttlecock is part of the MarketMint sports equipment collection.",
+    "price": 399,
+    "stock": 0,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 154,
+    "name": "Football",
+    "description": "Football is part of the MarketMint sports equipment collection.",
+    "price": 999,
+    "stock": 50,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/football/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 155,
+    "name": "Golf Ball",
+    "description": "Golf Ball is part of the MarketMint sports equipment collection.",
+    "price": 299,
+    "stock": 57,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 156,
+    "name": "Iron Golf",
+    "description": "Iron Golf is part of the MarketMint sports equipment collection.",
+    "price": 2999,
+    "stock": 3,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 157,
+    "name": "Metal Baseball Bat",
+    "description": "Metal Baseball Bat is part of the MarketMint sports equipment collection.",
+    "price": 1499,
+    "stock": 71,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 158,
+    "name": "Tennis Ball",
+    "description": "Tennis Ball is part of the MarketMint sports equipment collection.",
+    "price": 299,
+    "stock": 13,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 159,
+    "name": "Tennis Racket",
+    "description": "Tennis Racket is part of the MarketMint sports equipment collection.",
+    "price": 1999,
+    "stock": 20,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 160,
+    "name": "Volleyball",
+    "description": "Volleyball is part of the MarketMint sports equipment collection.",
+    "price": 899,
+    "stock": 27,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 161,
+    "name": "iPad Mini 2021 Starlight",
+    "description": "iPad Mini 2021 Starlight is part of the MarketMint tablets collection.",
+    "price": 44999,
+    "stock": 34,
+    "category": "electronics",
+    "subCategory": "tablets",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 162,
+    "name": "Samsung Galaxy Tab S8 Plus Grey",
+    "description": "Samsung Galaxy Tab S8 Plus Grey is part of the MarketMint tablets collection.",
+    "price": 59999,
+    "stock": 41,
+    "category": "electronics",
+    "subCategory": "tablets",
+    "brand": "Samsung",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 163,
+    "name": "Samsung Galaxy Tab White",
+    "description": "Samsung Galaxy Tab White is part of the MarketMint tablets collection.",
+    "price": 24999,
+    "stock": 48,
+    "category": "electronics",
+    "subCategory": "tablets",
+    "brand": "Samsung",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 164,
+    "name": "Amazon Echo Plus + Apple AirPods — Duo Set",
+    "description": "MarketMint two-item set featuring Amazon Echo Plus and Apple AirPods. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 20998,
+    "stock": 29,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 165,
+    "name": "Apple AirPods + Apple AirPods Max Silver — Duo Set",
+    "description": "MarketMint two-item set featuring Apple AirPods and Apple AirPods Max Silver. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 67998,
+    "stock": 36,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 166,
+    "name": "Apple AirPods Max Silver + Apple Airpower Wireless Charger — Duo Set",
+    "description": "MarketMint two-item set featuring Apple AirPods Max Silver and Apple Airpower Wireless Charger. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 59998,
+    "stock": 43,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 167,
+    "name": "Apple Airpower Wireless Charger + Apple HomePod Mini Cosmic Grey — Duo Set",
+    "description": "MarketMint two-item set featuring Apple Airpower Wireless Charger and Apple HomePod Mini Cosmic Grey. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 14998,
+    "stock": 50,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 168,
+    "name": "Apple HomePod Mini Cosmic Grey + Apple iPhone Charger — Duo Set",
+    "description": "MarketMint two-item set featuring Apple HomePod Mini Cosmic Grey and Apple iPhone Charger. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 11998,
+    "stock": 3,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 169,
+    "name": "Apple iPhone Charger + Apple MagSafe Battery Pack — Duo Set",
+    "description": "MarketMint two-item set featuring Apple iPhone Charger and Apple MagSafe Battery Pack. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 10998,
+    "stock": 3,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 170,
+    "name": "Apple MagSafe Battery Pack + Apple Watch Series 4 Gold — Duo Set",
+    "description": "MarketMint two-item set featuring Apple MagSafe Battery Pack and Apple Watch Series 4 Gold. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 33998,
+    "stock": 13,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Apple",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 171,
+    "name": "Apple Watch Series 4 Gold + Beats Flex Wireless Earphones — Duo Set",
+    "description": "MarketMint two-item set featuring Apple Watch Series 4 Gold and Beats Flex Wireless Earphones. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 29998,
+    "stock": 13,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 172,
+    "name": "Beats Flex Wireless Earphones + iPhone 12 Silicone Case with MagSafe Plum — Duo Set",
+    "description": "MarketMint two-item set featuring Beats Flex Wireless Earphones and iPhone 12 Silicone Case with MagSafe Plum. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 8998,
+    "stock": 20,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 173,
+    "name": "iPhone 12 Silicone Case with MagSafe Plum + Monopod — Duo Set",
+    "description": "MarketMint two-item set featuring iPhone 12 Silicone Case with MagSafe Plum and Monopod. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 4798,
+    "stock": 27,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 174,
+    "name": "Monopod + Selfie Lamp with iPhone — Duo Set",
+    "description": "MarketMint two-item set featuring Monopod and Selfie Lamp with iPhone. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 2098,
+    "stock": 34,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 175,
+    "name": "Selfie Lamp with iPhone + Selfie Stick Monopod — Duo Set",
+    "description": "MarketMint two-item set featuring Selfie Lamp with iPhone and Selfie Stick Monopod. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1898,
+    "stock": 41,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 176,
+    "name": "Selfie Stick Monopod + TV Studio Camera Pedestal — Duo Set",
+    "description": "MarketMint two-item set featuring Selfie Stick Monopod and TV Studio Camera Pedestal. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 25598,
+    "stock": 0,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 177,
+    "name": "TV Studio Camera Pedestal + Amazon Echo Plus — Duo Set",
+    "description": "MarketMint two-item set featuring TV Studio Camera Pedestal and Amazon Echo Plus. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 32998,
+    "stock": 0,
+    "category": "electronics",
+    "subCategory": "accessories",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 178,
+    "name": "Brown Leather Belt Watch + Longines Master Collection — Duo Set",
+    "description": "MarketMint two-item set featuring Brown Leather Belt Watch and Longines Master Collection. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 121998,
+    "stock": 53,
+    "category": "fashion",
+    "subCategory": "mens-watches",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 179,
+    "name": "Longines Master Collection + Rolex Cellini Date Black Dial — Duo Set",
+    "description": "MarketMint two-item set featuring Longines Master Collection and Rolex Cellini Date Black Dial. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 519998,
+    "stock": 60,
+    "category": "fashion",
+    "subCategory": "mens-watches",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 180,
+    "name": "Rolex Cellini Date Black Dial + Rolex Cellini Moonphase — Duo Set",
+    "description": "MarketMint two-item set featuring Rolex Cellini Date Black Dial and Rolex Cellini Moonphase. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 899998,
+    "stock": 67,
+    "category": "fashion",
+    "subCategory": "mens-watches",
+    "brand": "Rolex",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 181,
+    "name": "Rolex Cellini Moonphase + Rolex Datejust — Duo Set",
+    "description": "MarketMint two-item set featuring Rolex Cellini Moonphase and Rolex Datejust. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 949998,
+    "stock": 16,
+    "category": "fashion",
+    "subCategory": "mens-watches",
+    "brand": "Rolex",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 182,
+    "name": "Rolex Datejust + Rolex Submariner Watch — Duo Set",
+    "description": "MarketMint two-item set featuring Rolex Datejust and Rolex Submariner Watch. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1049998,
+    "stock": 16,
+    "category": "fashion",
+    "subCategory": "mens-watches",
+    "brand": "Rolex",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 183,
+    "name": "Rolex Submariner Watch + Brown Leather Belt Watch — Duo Set",
+    "description": "MarketMint two-item set featuring Rolex Submariner Watch and Brown Leather Belt Watch. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 601998,
+    "stock": 23,
+    "category": "fashion",
+    "subCategory": "mens-watches",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 184,
+    "name": "Blue Women's Handbag + Heshe Women's Leather Bag — Duo Set",
+    "description": "MarketMint two-item set featuring Blue Women's Handbag and Heshe Women's Leather Bag. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 4498,
+    "stock": 65,
+    "category": "fashion",
+    "subCategory": "womens-bags",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 185,
+    "name": "Heshe Women's Leather Bag + Prada Women Bag — Duo Set",
+    "description": "MarketMint two-item set featuring Heshe Women's Leather Bag and Prada Women Bag. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 62998,
+    "stock": 14,
+    "category": "fashion",
+    "subCategory": "womens-bags",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 186,
+    "name": "Prada Women Bag + White Faux Leather Backpack — Duo Set",
+    "description": "MarketMint two-item set featuring Prada Women Bag and White Faux Leather Backpack. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 61998,
+    "stock": 14,
+    "category": "fashion",
+    "subCategory": "womens-bags",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 187,
+    "name": "White Faux Leather Backpack + Women Handbag Black — Duo Set",
+    "description": "MarketMint two-item set featuring White Faux Leather Backpack and Women Handbag Black. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 3598,
+    "stock": 21,
+    "category": "fashion",
+    "subCategory": "womens-bags",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 188,
+    "name": "Women Handbag Black + Blue Women's Handbag — Duo Set",
+    "description": "MarketMint two-item set featuring Women Handbag Black and Blue Women's Handbag. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 3098,
+    "stock": 28,
+    "category": "fashion",
+    "subCategory": "womens-bags",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 189,
+    "name": "Green Crystal Earring + Heart Drop Earrings — Duo Set",
+    "description": "MarketMint two-item set featuring Green Crystal Earring and Heart Drop Earrings. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1298,
+    "stock": 3,
+    "category": "fashion",
+    "subCategory": "womens-jewellery",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 190,
+    "name": "Heart Drop Earrings + Silver Ring Set Women — Duo Set",
+    "description": "MarketMint two-item set featuring Heart Drop Earrings and Silver Ring Set Women. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1598,
+    "stock": 3,
+    "category": "fashion",
+    "subCategory": "womens-jewellery",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 191,
+    "name": "Silver Ring Set Women + Green Crystal Earring — Duo Set",
+    "description": "MarketMint two-item set featuring Silver Ring Set Women and Green Crystal Earring. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1698,
+    "stock": 19,
+    "category": "fashion",
+    "subCategory": "womens-jewellery",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 192,
+    "name": "IWC Ingenieur Automatic Steel + Rolex Datejust Women — Duo Set",
+    "description": "MarketMint two-item set featuring IWC Ingenieur Automatic Steel and Rolex Datejust Women. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 579998,
+    "stock": 0,
+    "category": "fashion",
+    "subCategory": "womens-watches",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 193,
+    "name": "Rolex Datejust Women + Watch Gold for Women — Duo Set",
+    "description": "MarketMint two-item set featuring Rolex Datejust Women and Watch Gold for Women. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 401998,
+    "stock": 0,
+    "category": "fashion",
+    "subCategory": "womens-watches",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 194,
+    "name": "Watch Gold for Women + Women's Wrist Watch — Duo Set",
+    "description": "MarketMint two-item set featuring Watch Gold for Women and Women's Wrist Watch. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 3498,
+    "stock": 40,
+    "category": "fashion",
+    "subCategory": "womens-watches",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 195,
+    "name": "Women's Wrist Watch + Women's Wrist Watch Black — Duo Set",
+    "description": "MarketMint two-item set featuring Women's Wrist Watch and Women's Wrist Watch Black. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 3098,
+    "stock": 47,
+    "category": "fashion",
+    "subCategory": "womens-watches",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 196,
+    "name": "Women's Wrist Watch Black + IWC Ingenieur Automatic Steel — Duo Set",
+    "description": "MarketMint two-item set featuring Women's Wrist Watch Black and IWC Ingenieur Automatic Steel. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 181598,
+    "stock": 26,
+    "category": "fashion",
+    "subCategory": "womens-watches",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 197,
+    "name": "Black Sun Glasses + Classic Sun Glasses — Duo Set",
+    "description": "MarketMint two-item set featuring Black Sun Glasses and Classic Sun Glasses. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1898,
+    "stock": 61,
+    "category": "fashion",
+    "subCategory": "sunglasses",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 198,
+    "name": "Classic Sun Glasses + Green and Black Glasses — Duo Set",
+    "description": "MarketMint two-item set featuring Classic Sun Glasses and Green and Black Glasses. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 2098,
+    "stock": 68,
+    "category": "fashion",
+    "subCategory": "sunglasses",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 199,
+    "name": "Green and Black Glasses + Party Glasses — Duo Set",
+    "description": "MarketMint two-item set featuring Green and Black Glasses and Party Glasses. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1698,
+    "stock": 17,
+    "category": "fashion",
+    "subCategory": "sunglasses",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 200,
+    "name": "Party Glasses + Sunglasses — Duo Set",
+    "description": "MarketMint two-item set featuring Party Glasses and Sunglasses. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1398,
+    "stock": 17,
+    "category": "fashion",
+    "subCategory": "sunglasses",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 201,
+    "name": "Sunglasses + Black Sun Glasses — Duo Set",
+    "description": "MarketMint two-item set featuring Sunglasses and Black Sun Glasses. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1698,
+    "stock": 24,
+    "category": "fashion",
+    "subCategory": "sunglasses",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 202,
+    "name": "Essence Mascara Lash Princess + Eyeshadow Palette with Mirror — Duo Set",
+    "description": "MarketMint two-item set featuring Essence Mascara Lash Princess and Eyeshadow Palette with Mirror. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1398,
+    "stock": 3,
+    "category": "beauty",
+    "subCategory": "makeup",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 203,
+    "name": "Eyeshadow Palette with Mirror + Powder Canister — Duo Set",
+    "description": "MarketMint two-item set featuring Eyeshadow Palette with Mirror and Powder Canister. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1498,
+    "stock": 3,
+    "category": "beauty",
+    "subCategory": "makeup",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 204,
+    "name": "Powder Canister + Red Lipstick — Duo Set",
+    "description": "MarketMint two-item set featuring Powder Canister and Red Lipstick. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1048,
+    "stock": 45,
+    "category": "beauty",
+    "subCategory": "makeup",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 205,
+    "name": "Red Lipstick + Red Nail Polish — Duo Set",
+    "description": "MarketMint two-item set featuring Red Lipstick and Red Nail Polish. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 748,
+    "stock": 52,
+    "category": "beauty",
+    "subCategory": "makeup",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 206,
+    "name": "Red Nail Polish + Essence Mascara Lash Princess — Duo Set",
+    "description": "MarketMint two-item set featuring Red Nail Polish and Essence Mascara Lash Princess. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 798,
+    "stock": 31,
+    "category": "beauty",
+    "subCategory": "makeup",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 207,
+    "name": "Calvin Klein CK One + Chanel Coco Noir Eau De — Duo Set",
+    "description": "MarketMint two-item set featuring Calvin Klein CK One and Chanel Coco Noir Eau De. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 14498,
+    "stock": 66,
+    "category": "beauty",
+    "subCategory": "fragrances",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 208,
+    "name": "Chanel Coco Noir Eau De + Dior J'adore — Duo Set",
+    "description": "MarketMint two-item set featuring Chanel Coco Noir Eau De and Dior J'adore. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 20998,
+    "stock": 15,
+    "category": "beauty",
+    "subCategory": "fragrances",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 209,
+    "name": "Dior J'adore + Dolce Shine Eau de — Duo Set",
+    "description": "MarketMint two-item set featuring Dior J'adore and Dolce Shine Eau de. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 17498,
+    "stock": 0,
+    "category": "beauty",
+    "subCategory": "fragrances",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 210,
+    "name": "Dolce Shine Eau de + Gucci Bloom Eau de — Duo Set",
+    "description": "MarketMint two-item set featuring Dolce Shine Eau de and Gucci Bloom Eau de. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 16498,
+    "stock": 0,
+    "category": "beauty",
+    "subCategory": "fragrances",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 211,
+    "name": "Gucci Bloom Eau de + Calvin Klein CK One — Duo Set",
+    "description": "MarketMint two-item set featuring Gucci Bloom Eau de and Calvin Klein CK One. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 12498,
+    "stock": 29,
+    "category": "beauty",
+    "subCategory": "fragrances",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 212,
+    "name": "Decoration Swing + Family Tree Photo Frame — Duo Set",
+    "description": "MarketMint two-item set featuring Decoration Swing and Family Tree Photo Frame. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 4998,
+    "stock": 13,
+    "category": "home-living",
+    "subCategory": "decoration",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 213,
+    "name": "Family Tree Photo Frame + House Showpiece Plant — Duo Set",
+    "description": "MarketMint two-item set featuring Family Tree Photo Frame and House Showpiece Plant. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1598,
+    "stock": 13,
+    "category": "home-living",
+    "subCategory": "decoration",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 214,
+    "name": "House Showpiece Plant + Plant Pot — Duo Set",
+    "description": "MarketMint two-item set featuring House Showpiece Plant and Plant Pot. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1098,
+    "stock": 20,
+    "category": "home-living",
+    "subCategory": "decoration",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 215,
+    "name": "Plant Pot + Table Lamp — Duo Set",
+    "description": "MarketMint two-item set featuring Plant Pot and Table Lamp. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1998,
+    "stock": 27,
+    "category": "home-living",
+    "subCategory": "decoration",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 216,
+    "name": "Table Lamp + Decoration Swing — Duo Set",
+    "description": "MarketMint two-item set featuring Table Lamp and Decoration Swing. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 5498,
+    "stock": 34,
+    "category": "home-living",
+    "subCategory": "decoration",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 217,
+    "name": "Bamboo Spatula + Black Aluminium Cup — Duo Set",
+    "description": "MarketMint two-item set featuring Bamboo Spatula and Black Aluminium Cup. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 648,
+    "stock": 41,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 218,
+    "name": "Black Aluminium Cup + Black Whisk — Duo Set",
+    "description": "MarketMint two-item set featuring Black Aluminium Cup and Black Whisk. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 698,
+    "stock": 48,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 219,
+    "name": "Black Whisk + Boxed Blender — Duo Set",
+    "description": "MarketMint two-item set featuring Black Whisk and Boxed Blender. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 3298,
+    "stock": 55,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 220,
+    "name": "Boxed Blender + Carbon Steel Wok — Duo Set",
+    "description": "MarketMint two-item set featuring Boxed Blender and Carbon Steel Wok. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 4598,
+    "stock": 62,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 221,
+    "name": "Carbon Steel Wok + Chopping Board — Duo Set",
+    "description": "MarketMint two-item set featuring Carbon Steel Wok and Chopping Board. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 2098,
+    "stock": 0,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 222,
+    "name": "Chopping Board + Citrus Squeezer Yellow — Duo Set",
+    "description": "MarketMint two-item set featuring Chopping Board and Citrus Squeezer Yellow. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 898,
+    "stock": 0,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 223,
+    "name": "Citrus Squeezer Yellow + Egg Slicer — Duo Set",
+    "description": "MarketMint two-item set featuring Citrus Squeezer Yellow and Egg Slicer. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 698,
+    "stock": 3,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 224,
+    "name": "Egg Slicer + Electric Stove — Duo Set",
+    "description": "MarketMint two-item set featuring Egg Slicer and Electric Stove. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 3798,
+    "stock": 3,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 225,
+    "name": "Electric Stove + Fine Mesh Strainer — Duo Set",
+    "description": "MarketMint two-item set featuring Electric Stove and Fine Mesh Strainer. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 3848,
+    "stock": 32,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 226,
+    "name": "Fine Mesh Strainer + Fork — Duo Set",
+    "description": "MarketMint two-item set featuring Fine Mesh Strainer and Fork. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 498,
+    "stock": 39,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 227,
+    "name": "Fork + Glass — Duo Set",
+    "description": "MarketMint two-item set featuring Fork and Glass. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 398,
+    "stock": 46,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 228,
+    "name": "Glass + Grater Black — Duo Set",
+    "description": "MarketMint two-item set featuring Glass and Grater Black. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 648,
+    "stock": 53,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/grater-black/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 229,
+    "name": "Grater Black + Hand Blender — Duo Set",
+    "description": "MarketMint two-item set featuring Grater Black and Hand Blender. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 2198,
+    "stock": 60,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/grater-black/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/hand-blender/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 230,
+    "name": "Hand Blender + Ice Cube Tray — Duo Set",
+    "description": "MarketMint two-item set featuring Hand Blender and Ice Cube Tray. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1998,
+    "stock": 67,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/hand-blender/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 231,
+    "name": "Ice Cube Tray + Kitchen Sieve — Duo Set",
+    "description": "MarketMint two-item set featuring Ice Cube Tray and Kitchen Sieve. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 498,
+    "stock": 16,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 232,
+    "name": "Kitchen Sieve + Knife — Duo Set",
+    "description": "MarketMint two-item set featuring Kitchen Sieve and Knife. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 898,
+    "stock": 16,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 233,
+    "name": "Knife + Lunch Box — Duo Set",
+    "description": "MarketMint two-item set featuring Knife and Lunch Box. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1398,
+    "stock": 23,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 234,
+    "name": "Lunch Box + Microwave Oven — Duo Set",
+    "description": "MarketMint two-item set featuring Lunch Box and Microwave Oven. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 7798,
+    "stock": 30,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 235,
+    "name": "Microwave Oven + Mug Tree Stand — Duo Set",
+    "description": "MarketMint two-item set featuring Microwave Oven and Mug Tree Stand. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 7898,
+    "stock": 37,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 236,
+    "name": "Mug Tree Stand + Pan — Duo Set",
+    "description": "MarketMint two-item set featuring Mug Tree Stand and Pan. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 2098,
+    "stock": 3,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/pan/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 237,
+    "name": "Pan + Plate — Duo Set",
+    "description": "MarketMint two-item set featuring Pan and Plate. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1598,
+    "stock": 3,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/pan/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 238,
+    "name": "Plate + Red Tongs — Duo Set",
+    "description": "MarketMint two-item set featuring Plate and Red Tongs. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 698,
+    "stock": 0,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 239,
+    "name": "Red Tongs + Silver Pot With Glass Cap — Duo Set",
+    "description": "MarketMint two-item set featuring Red Tongs and Silver Pot With Glass Cap. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1798,
+    "stock": 0,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 240,
+    "name": "Silver Pot With Glass Cap + Slotted Turner — Duo Set",
+    "description": "MarketMint two-item set featuring Silver Pot With Glass Cap and Slotted Turner. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1748,
+    "stock": 14,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 241,
+    "name": "Slotted Turner + Spice Rack — Duo Set",
+    "description": "MarketMint two-item set featuring Slotted Turner and Spice Rack. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1248,
+    "stock": 14,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 242,
+    "name": "Spice Rack + Spoon — Duo Set",
+    "description": "MarketMint two-item set featuring Spice Rack and Spoon. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1148,
+    "stock": 21,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 243,
+    "name": "Spoon + Tray — Duo Set",
+    "description": "MarketMint two-item set featuring Spoon and Tray. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 648,
+    "stock": 28,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/tray/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 244,
+    "name": "Tray + Wooden Rolling Pin — Duo Set",
+    "description": "MarketMint two-item set featuring Tray and Wooden Rolling Pin. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 798,
+    "stock": 35,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/tray/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 245,
+    "name": "Wooden Rolling Pin + Yellow Peeler — Duo Set",
+    "description": "MarketMint two-item set featuring Wooden Rolling Pin and Yellow Peeler. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 498,
+    "stock": 42,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 246,
+    "name": "Yellow Peeler + Bamboo Spatula — Duo Set",
+    "description": "MarketMint two-item set featuring Yellow Peeler and Bamboo Spatula. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 448,
+    "stock": 41,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 247,
+    "name": "Apple + Cucumber — Duo Set",
+    "description": "MarketMint two-item set featuring Apple and Cucumber. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 198,
+    "stock": 56,
+    "category": "grocery",
+    "subCategory": "fresh-food",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/groceries/cucumber/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 248,
+    "name": "Cucumber + Green Bell Pepper — Duo Set",
+    "description": "MarketMint two-item set featuring Cucumber and Green Bell Pepper. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 148,
+    "stock": 63,
+    "category": "grocery",
+    "subCategory": "fresh-food",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/cucumber/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 249,
+    "name": "Green Bell Pepper + Kiwi — Duo Set",
+    "description": "MarketMint two-item set featuring Green Bell Pepper and Kiwi. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 278,
+    "stock": 3,
+    "category": "grocery",
+    "subCategory": "fresh-food",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/groceries/kiwi/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 250,
+    "name": "Kiwi + Lemon — Duo Set",
+    "description": "MarketMint two-item set featuring Kiwi and Lemon. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 228,
+    "stock": 3,
+    "category": "grocery",
+    "subCategory": "fresh-food",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/kiwi/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/groceries/lemon/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 251,
+    "name": "Lemon + Potato — Duo Set",
+    "description": "MarketMint two-item set featuring Lemon and Potato. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 88,
+    "stock": 19,
+    "category": "grocery",
+    "subCategory": "fresh-food",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/lemon/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/groceries/potatoes/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 252,
+    "name": "Potato + Strawberry — Duo Set",
+    "description": "MarketMint two-item set featuring Potato and Strawberry. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 238,
+    "stock": 26,
+    "category": "grocery",
+    "subCategory": "fresh-food",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/potatoes/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/groceries/strawberry/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 253,
+    "name": "Strawberry + Tomato — Duo Set",
+    "description": "MarketMint two-item set featuring Strawberry and Tomato. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 258,
+    "stock": 33,
+    "category": "grocery",
+    "subCategory": "fresh-food",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/strawberry/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 254,
+    "name": "Tomato + Apple — Duo Set",
+    "description": "MarketMint two-item set featuring Tomato and Apple. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 208,
+    "stock": 40,
+    "category": "grocery",
+    "subCategory": "fresh-food",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 255,
+    "name": "Honey Jar + Juice — Duo Set",
+    "description": "MarketMint two-item set featuring Honey Jar and Juice. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 528,
+    "stock": 0,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/honey-jar/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/groceries/juice/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 256,
+    "name": "Juice + Milk — Duo Set",
+    "description": "MarketMint two-item set featuring Juice and Milk. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 198,
+    "stock": 0,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/juice/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/groceries/milk/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 257,
+    "name": "Milk + Mulberry — Duo Set",
+    "description": "MarketMint two-item set featuring Milk and Mulberry. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 268,
+    "stock": 61,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/milk/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/groceries/mulberry/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 258,
+    "name": "Mulberry + Nescafe Coffee — Duo Set",
+    "description": "MarketMint two-item set featuring Mulberry and Nescafe Coffee. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 598,
+    "stock": 68,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/mulberry/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 259,
+    "name": "Nescafe Coffee + Rice — Duo Set",
+    "description": "MarketMint two-item set featuring Nescafe Coffee and Rice. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 598,
+    "stock": 17,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/groceries/rice/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 260,
+    "name": "Rice + Soft Drinks — Duo Set",
+    "description": "MarketMint two-item set featuring Rice and Soft Drinks. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 248,
+    "stock": 17,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/rice/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 261,
+    "name": "Soft Drinks + Tissue Paper Box — Duo Set",
+    "description": "MarketMint two-item set featuring Soft Drinks and Tissue Paper Box. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 148,
+    "stock": 24,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 262,
+    "name": "Tissue Paper Box + Water — Duo Set",
+    "description": "MarketMint two-item set featuring Tissue Paper Box and Water. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 128,
+    "stock": 3,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/groceries/water/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 263,
+    "name": "Water + Honey Jar — Duo Set",
+    "description": "MarketMint two-item set featuring Water and Honey Jar. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 428,
+    "stock": 3,
+    "category": "grocery",
+    "subCategory": "pantry",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/groceries/water/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/groceries/honey-jar/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 264,
+    "name": "American Football + Baseball Ball — Duo Set",
+    "description": "MarketMint two-item set featuring American Football and Baseball Ball. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1398,
+    "stock": 45,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 265,
+    "name": "Baseball Ball + Baseball Glove — Duo Set",
+    "description": "MarketMint two-item set featuring Baseball Ball and Baseball Glove. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1698,
+    "stock": 52,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 266,
+    "name": "Baseball Glove + Basketball — Duo Set",
+    "description": "MarketMint two-item set featuring Baseball Glove and Basketball. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 2598,
+    "stock": 59,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 267,
+    "name": "Basketball + Basketball Rim — Duo Set",
+    "description": "MarketMint two-item set featuring Basketball and Basketball Rim. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 3798,
+    "stock": 66,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 268,
+    "name": "Basketball Rim + Cricket Ball — Duo Set",
+    "description": "MarketMint two-item set featuring Basketball Rim and Cricket Ball. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 2848,
+    "stock": 15,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 269,
+    "name": "Cricket Ball + Cricket Bat — Duo Set",
+    "description": "MarketMint two-item set featuring Cricket Ball and Cricket Bat. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 2348,
+    "stock": 15,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 270,
+    "name": "Cricket Bat + Cricket Helmet — Duo Set",
+    "description": "MarketMint two-item set featuring Cricket Bat and Cricket Helmet. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 3498,
+    "stock": 22,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 271,
+    "name": "Cricket Helmet + Cricket Wicket — Duo Set",
+    "description": "MarketMint two-item set featuring Cricket Helmet and Cricket Wicket. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 2398,
+    "stock": 29,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 272,
+    "name": "Cricket Wicket + Feather Shuttlecock — Duo Set",
+    "description": "MarketMint two-item set featuring Cricket Wicket and Feather Shuttlecock. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1298,
+    "stock": 0,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 273,
+    "name": "Feather Shuttlecock + Football — Duo Set",
+    "description": "MarketMint two-item set featuring Feather Shuttlecock and Football. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1398,
+    "stock": 0,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/football/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 274,
+    "name": "Football + Golf Ball — Duo Set",
+    "description": "MarketMint two-item set featuring Football and Golf Ball. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1298,
+    "stock": 50,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/football/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 275,
+    "name": "Golf Ball + Iron Golf — Duo Set",
+    "description": "MarketMint two-item set featuring Golf Ball and Iron Golf. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 3298,
+    "stock": 3,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 276,
+    "name": "Iron Golf + Metal Baseball Bat — Duo Set",
+    "description": "MarketMint two-item set featuring Iron Golf and Metal Baseball Bat. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 4498,
+    "stock": 3,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 277,
+    "name": "Metal Baseball Bat + Tennis Ball — Duo Set",
+    "description": "MarketMint two-item set featuring Metal Baseball Bat and Tennis Ball. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1798,
+    "stock": 13,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 278,
+    "name": "Tennis Ball + Tennis Racket — Duo Set",
+    "description": "MarketMint two-item set featuring Tennis Ball and Tennis Racket. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 2298,
+    "stock": 13,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 279,
+    "name": "Tennis Racket + Volleyball — Duo Set",
+    "description": "MarketMint two-item set featuring Tennis Racket and Volleyball. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 2898,
+    "stock": 20,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 280,
+    "name": "Volleyball + American Football — Duo Set",
+    "description": "MarketMint two-item set featuring Volleyball and American Football. Includes one of each pictured product. Sold as a separate set in the demonstration catalog.",
+    "price": 1898,
+    "stock": 27,
+    "category": "sports",
+    "subCategory": "sports-equipment",
+    "brand": "Generic",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 281,
+    "name": "Bamboo Spatula + Black Aluminium Cup + Black Whisk — Trio Set",
+    "description": "Three-item MarketMint demonstration set containing one Bamboo Spatula, one Black Aluminium Cup and one Black Whisk. The product gallery shows the included items.",
+    "price": 947,
+    "stock": 41,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/thumbnail.webp"
+    ],
+    "variants": [],
+    "rating": 0,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "id": 282,
+    "name": "Black Aluminium Cup + Black Whisk + Boxed Blender — Trio Set",
+    "description": "Three-item MarketMint demonstration set containing one Black Aluminium Cup, one Black Whisk and one Boxed Blender. The product gallery shows the included items.",
+    "price": 3697,
+    "stock": 48,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "MarketMint",
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/thumbnail.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/thumbnail.webp"
     ],
     "variants": [],
     "rating": 0,

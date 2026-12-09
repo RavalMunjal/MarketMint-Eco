@@ -8,6 +8,7 @@ import {
   Truck,
 } from "lucide-react";
 import { getCachedHomeCatalog } from "@/lib/services/product.service";
+import { formatCatalogLabel } from "@/lib/shipping";
 import { ProductCard } from "@/components/store/ProductCard";
 import { ProductImage } from "@/components/ui/ProductImage";
 
@@ -150,7 +151,7 @@ export default async function HomePage() {
                 </div>
                 <div className="min-w-0 flex-1">
                   <h3 className="truncate text-base font-semibold text-[#183C32] group-hover:text-[#C17C48]">
-                    {category.name}
+                    {formatCatalogLabel(category.name)}
                   </h3>
                   <p className="mt-0.5 text-xs text-[#525e58]">
                     {category.count}{" "}

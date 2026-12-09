@@ -8,6 +8,7 @@ import {
   getCachedProductById,
 } from "@/lib/services/product.service";
 import { isValidObjectId } from "@/lib/validations/common";
+import { formatCatalogLabel } from "@/lib/shipping";
 import { BackButton } from "@/components/store/BackButton";
 import { ProductGallery } from "@/components/store/ProductGallery";
 import { ProductPurchaseBox } from "@/components/store/ProductPurchaseBox";
@@ -62,7 +63,7 @@ async function ProductDetailsContent({ params }: ProductDetailPageProps) {
             href={`/categories/${encodeURIComponent(product.category)}`}
             className="hover:text-[#183C32]"
           >
-            {product.category}
+            {formatCatalogLabel(product.category)}
           </Link>
           <ChevronRight className="h-4 w-4" />
           <span className="font-semibold text-[#183C32]">{product.name}</span>
@@ -82,11 +83,11 @@ async function ProductDetailsContent({ params }: ProductDetailPageProps) {
             <div className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#C17C48]">
               <span>{product.brand}</span>
               <span>•</span>
-              <span>{product.category}</span>
+              <span>{formatCatalogLabel(product.category)}</span>
               {product.subCategory && (
                 <>
                   <span>•</span>
-                  <span>{product.subCategory}</span>
+                  <span>{formatCatalogLabel(product.subCategory)}</span>
                 </>
               )}
             </div>

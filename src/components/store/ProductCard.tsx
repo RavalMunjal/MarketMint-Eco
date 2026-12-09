@@ -6,7 +6,7 @@ import { useSession } from "next-auth/react";
 import { Check, Heart, ShoppingBag, Star } from "lucide-react";
 import { ProductImage } from "@/components/ui/ProductImage";
 import { Badge } from "@/components/ui/Badge";
-import { formatINR } from "@/lib/shipping";
+import { formatCatalogLabel, formatINR } from "@/lib/shipping";
 import { useWishlistStore } from "@/lib/stores/wishlist.store";
 import {
   addCartItemWithSync,
@@ -118,8 +118,10 @@ export function ProductCard({ product }: ProductCardProps) {
         </Link>
 
         <p className="mt-1 text-xs text-[#6b7570]">
-          {product.category}
-          {product.subCategory ? ` • ${product.subCategory}` : ""}
+          {formatCatalogLabel(product.category)}
+          {product.subCategory
+            ? ` • ${formatCatalogLabel(product.subCategory)}`
+            : ""}
         </p>
 
         <div className="mt-auto flex items-center justify-between gap-2 pt-4">

@@ -1,3 +1,4 @@
+import { connection } from "next/server";
 import { getCurrentUser } from "@/lib/auth-helpers";
 import {
   canUserReviewProduct,
@@ -10,6 +11,8 @@ export async function ProductReviewsSection({
 }: {
   productId: string;
 }) {
+  await connection();
+
   const [reviews, currentUser] = await Promise.all([
     getProductReviews(productId),
     getCurrentUser(),

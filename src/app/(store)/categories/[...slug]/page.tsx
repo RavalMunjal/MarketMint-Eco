@@ -7,6 +7,7 @@ import {
   getCachedCategories,
   getCachedStorefrontProducts,
 } from "@/lib/services/product.service";
+import { formatCatalogLabel } from "@/lib/shipping";
 import { ProductCard } from "@/components/store/ProductCard";
 
 export const metadata: Metadata = {
@@ -76,13 +77,13 @@ async function CategoryProductsContent({ params }: CategorySlugPageProps) {
               : "font-semibold text-[#183C32]"
           }
         >
-          {matchedCategory.name}
+          {formatCatalogLabel(matchedCategory.name)}
         </Link>
         {matchedSubCategory && (
           <>
             <ChevronRight className="h-4 w-4" />
             <span className="font-semibold text-[#183C32]">
-              {matchedSubCategory}
+              {formatCatalogLabel(matchedSubCategory)}
             </span>
           </>
         )}
@@ -92,8 +93,8 @@ async function CategoryProductsContent({ params }: CategorySlugPageProps) {
         <div>
           <h1 className="text-3xl font-bold text-[#183C32]">
             {matchedSubCategory
-              ? `${matchedCategory.name} / ${matchedSubCategory}`
-              : matchedCategory.name}
+              ? `${formatCatalogLabel(matchedCategory.name)} / ${formatCatalogLabel(matchedSubCategory)}`
+              : formatCatalogLabel(matchedCategory.name)}
           </h1>
           <p className="mt-1 text-sm text-[#525e58]">
             Showing {result.totalCount}{" "}
@@ -112,7 +113,7 @@ async function CategoryProductsContent({ params }: CategorySlugPageProps) {
                   : "border-[#E2E5DF] bg-white text-[#202824] hover:border-[#183C32]"
               }`}
             >
-              {sub.name} ({sub.count})
+              {formatCatalogLabel(sub.name)} ({sub.count})
             </Link>
           ))}
         </div>
