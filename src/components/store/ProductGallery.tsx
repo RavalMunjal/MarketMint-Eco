@@ -11,12 +11,13 @@ interface ProductGalleryProps {
 export function ProductGallery({ images, productName }: ProductGalleryProps) {
   const safeImages = images.length > 0 ? images : [""];
   const [selectedIndex, setSelectedIndex] = useState(0);
+  const activeIndex = selectedIndex < safeImages.length ? selectedIndex : 0;
 
   return (
     <div className="space-y-3">
       <div className="aspect-square overflow-hidden rounded-xl border border-[#E2E5DF] bg-[#F6F4EE]">
         <ProductImage
-          src={safeImages[selectedIndex]}
+          src={safeImages[activeIndex]}
           alt={productName}
           className="h-full w-full object-cover"
         />
@@ -31,7 +32,7 @@ export function ProductGallery({ images, productName }: ProductGalleryProps) {
               onClick={() => setSelectedIndex(index)}
               aria-label={`View image ${index + 1}`}
               className={`aspect-square overflow-hidden rounded-lg border bg-[#F6F4EE] cursor-pointer ${
-                selectedIndex === index
+                activeIndex === index
                   ? "border-[#183C32] ring-2 ring-[#183C32]/20"
                   : "border-[#E2E5DF] hover:border-[#183C32]/50"
               }`}

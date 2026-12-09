@@ -14,9 +14,11 @@ export function ProductImage({
   alt,
   className = "h-full w-full object-cover",
 }: ProductImageProps) {
-  const [hasError, setHasError] = useState(false);
+  const [failedSrc, setFailedSrc] = useState<string | null>(null);
+  const trimmedSrc = src?.trim();
+  const hasError = !trimmedSrc || failedSrc === trimmedSrc;
 
-  if (!src || hasError) {
+  if (hasError) {
     return (
       <div
         className={`flex flex-col items-center justify-center bg-[#DCE5DB]/40 text-[#183C32]/60 ${className}`}
@@ -32,10 +34,10 @@ export function ProductImage({
     // Standard img tag ensures arbitrary external URLs from product.json work cleanly with an onError fallback
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src={src}
+      src={trimmedSrc}
       alt={alt}
       className={className}
-      onError={() => setHasError(true)}
+      onError={() => setFailedSrc(trimmedSrc)}
     />
   );
 }

@@ -23,8 +23,16 @@ export function ProductFiltersSidebar({ options }: ProductFiltersSidebarProps) {
   const [minPrice, setMinPrice] = useState(urlMinPrice);
   const [maxPrice, setMaxPrice] = useState(urlMaxPrice);
 
+  const matchedCategoryKey = activeCategory
+    ? Object.keys(options.subCategoriesByCategory).find(
+        (key) => key.toLowerCase() === activeCategory.toLowerCase()
+      )
+    : undefined;
+
   const subCategories = activeCategory
-    ? options.subCategoriesByCategory[activeCategory] || []
+    ? matchedCategoryKey
+      ? options.subCategoriesByCategory[matchedCategoryKey] || []
+      : []
     : Array.from(
         new Set(Object.values(options.subCategoriesByCategory).flat())
       ).sort();
